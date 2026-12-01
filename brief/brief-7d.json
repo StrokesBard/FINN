@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-11-28T03:00:44.036851+05:30",
+ "generated_at": "2026-12-01T08:18:51.750712+05:30",
  "window": {
   "key": "7d",
   "label": "Last 7 days",
-  "start": "2026-11-21T03:00:44.036851+05:30",
-  "end": "2026-11-28T03:00:44.036851+05:30"
+  "start": "2026-11-24T08:18:51.750712+05:30",
+  "end": "2026-12-01T08:18:51.750712+05:30"
  },
  "windows": [
   {
@@ -104,26 +104,30 @@
   "volume_lookback_sessions": 20
  },
  "counts": {
-  "needs_you": 2,
-  "worth_knowing": 7,
-  "routine_filings": 11,
-  "filings": 19,
-  "companies": 9
+  "needs_you": 5,
+  "worth_knowing": 8,
+  "routine_filings": 16,
+  "filings": 27,
+  "companies": 14
  },
  "cards": [
   {
-   "id": "HAL:price_move:2026-11-27",
+   "id": "HAL:price_move:2026-11-30",
    "symbol": "HAL",
    "company": "Hindustan Aeronautics Limited",
    "category": "price_move",
    "category_label": "Unusual move",
    "tier": "needs_you",
-   "time": "2026-11-27T15:30:00+05:30",
+   "time": "2026-11-30T15:30:00+05:30",
    "headline": "Unusual volume",
    "why": [
     {
      "text": "27 Nov: Traded 3.0× its average volume of the previous 20 sessions, beyond your 2× threshold.",
      "evidence": "NSE bhavcopy files 28 Oct – 27 Nov 2026"
+    },
+    {
+     "text": "30 Nov: Traded 3.4× its average volume of the previous 20 sessions, beyond your 2× threshold.",
+     "evidence": "NSE bhavcopy files 29 Oct – 30 Nov 2026"
     }
    ],
    "filings": [],
@@ -242,11 +246,404 @@
      "price_hit": false,
      "volume_hit": true,
      "caveats": []
+    },
+    {
+     "day": "2026-11-30",
+     "close": 5274.2,
+     "prev_close": 5074.0,
+     "change_pct": 3.945605045329126,
+     "volume": 3083784,
+     "avg_volume": 903056.15,
+     "volume_multiple": 3.414830849665328,
+     "source_url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261130_F_0000.csv.zip",
+     "lookback": [
+      {
+       "day": "2026-10-29",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261029_F_0000.csv.zip",
+       "volume": 509555
+      },
+      {
+       "day": "2026-10-30",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261030_F_0000.csv.zip",
+       "volume": 699027
+      },
+      {
+       "day": "2026-11-02",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261102_F_0000.csv.zip",
+       "volume": 584497
+      },
+      {
+       "day": "2026-11-03",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261103_F_0000.csv.zip",
+       "volume": 774647
+      },
+      {
+       "day": "2026-11-04",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261104_F_0000.csv.zip",
+       "volume": 1242735
+      },
+      {
+       "day": "2026-11-05",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261105_F_0000.csv.zip",
+       "volume": 913480
+      },
+      {
+       "day": "2026-11-06",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261106_F_0000.csv.zip",
+       "volume": 1168786
+      },
+      {
+       "day": "2026-11-09",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261109_F_0000.csv.zip",
+       "volume": 831506
+      },
+      {
+       "day": "2026-11-11",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261111_F_0000.csv.zip",
+       "volume": 843514
+      },
+      {
+       "day": "2026-11-12",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261112_F_0000.csv.zip",
+       "volume": 2596682
+      },
+      {
+       "day": "2026-11-13",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261113_F_0000.csv.zip",
+       "volume": 900759
+      },
+      {
+       "day": "2026-11-16",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261116_F_0000.csv.zip",
+       "volume": 446223
+      },
+      {
+       "day": "2026-11-17",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261117_F_0000.csv.zip",
+       "volume": 449126
+      },
+      {
+       "day": "2026-11-18",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261118_F_0000.csv.zip",
+       "volume": 517433
+      },
+      {
+       "day": "2026-11-19",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261119_F_0000.csv.zip",
+       "volume": 576125
+      },
+      {
+       "day": "2026-11-20",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261120_F_0000.csv.zip",
+       "volume": 492812
+      },
+      {
+       "day": "2026-11-23",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261123_F_0000.csv.zip",
+       "volume": 440368
+      },
+      {
+       "day": "2026-11-25",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261125_F_0000.csv.zip",
+       "volume": 980966
+      },
+      {
+       "day": "2026-11-26",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261126_F_0000.csv.zip",
+       "volume": 680832
+      },
+      {
+       "day": "2026-11-27",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261127_F_0000.csv.zip",
+       "volume": 2412050
+      }
+     ],
+     "price_hit": false,
+     "volume_hit": true,
+     "caveats": []
+    }
+   ],
+   "related": [
+    "Management change"
+   ],
+   "rank": 1,
+   "rank_reason": "1st of 5 in Needs you. Cards sort by category (Unusual move is 2nd in the order), then newest first."
+  },
+  {
+   "id": "PETRONET:price_move:2026-11-30",
+   "symbol": "PETRONET",
+   "company": "Petronet LNG Limited",
+   "category": "price_move",
+   "category_label": "Unusual move",
+   "tier": "needs_you",
+   "time": "2026-11-30T15:30:00+05:30",
+   "headline": "Unusual volume",
+   "why": [
+    {
+     "text": "30 Nov: Traded 2.0× its average volume of the previous 20 sessions, beyond your 2× threshold.",
+     "evidence": "NSE bhavcopy files 29 Oct – 30 Nov 2026"
+    }
+   ],
+   "filings": [],
+   "moves": [
+    {
+     "day": "2026-11-30",
+     "close": 335.0,
+     "prev_close": 322.35,
+     "change_pct": 3.9243058787032714,
+     "volume": 6931433,
+     "avg_volume": 3407833.05,
+     "volume_multiple": 2.0339708249498902,
+     "source_url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261130_F_0000.csv.zip",
+     "lookback": [
+      {
+       "day": "2026-10-29",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261029_F_0000.csv.zip",
+       "volume": 1927423
+      },
+      {
+       "day": "2026-10-30",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261030_F_0000.csv.zip",
+       "volume": 1717275
+      },
+      {
+       "day": "2026-11-02",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261102_F_0000.csv.zip",
+       "volume": 4485259
+      },
+      {
+       "day": "2026-11-03",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261103_F_0000.csv.zip",
+       "volume": 6055204
+      },
+      {
+       "day": "2026-11-04",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261104_F_0000.csv.zip",
+       "volume": 4526374
+      },
+      {
+       "day": "2026-11-05",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261105_F_0000.csv.zip",
+       "volume": 3947814
+      },
+      {
+       "day": "2026-11-06",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261106_F_0000.csv.zip",
+       "volume": 2665155
+      },
+      {
+       "day": "2026-11-09",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261109_F_0000.csv.zip",
+       "volume": 2393414
+      },
+      {
+       "day": "2026-11-11",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261111_F_0000.csv.zip",
+       "volume": 5823724
+      },
+      {
+       "day": "2026-11-12",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261112_F_0000.csv.zip",
+       "volume": 5283869
+      },
+      {
+       "day": "2026-11-13",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261113_F_0000.csv.zip",
+       "volume": 8628775
+      },
+      {
+       "day": "2026-11-16",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261116_F_0000.csv.zip",
+       "volume": 2029892
+      },
+      {
+       "day": "2026-11-17",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261117_F_0000.csv.zip",
+       "volume": 2163381
+      },
+      {
+       "day": "2026-11-18",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261118_F_0000.csv.zip",
+       "volume": 2344791
+      },
+      {
+       "day": "2026-11-19",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261119_F_0000.csv.zip",
+       "volume": 2793464
+      },
+      {
+       "day": "2026-11-20",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261120_F_0000.csv.zip",
+       "volume": 3431918
+      },
+      {
+       "day": "2026-11-23",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261123_F_0000.csv.zip",
+       "volume": 2209559
+      },
+      {
+       "day": "2026-11-25",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261125_F_0000.csv.zip",
+       "volume": 1895047
+      },
+      {
+       "day": "2026-11-26",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261126_F_0000.csv.zip",
+       "volume": 2228534
+      },
+      {
+       "day": "2026-11-27",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261127_F_0000.csv.zip",
+       "volume": 1605789
+      }
+     ],
+     "price_hit": false,
+     "volume_hit": true,
+     "caveats": []
     }
    ],
    "related": [],
-   "rank": 1,
-   "rank_reason": "1st of 2 in Needs you. Cards sort by category (Unusual move is 2nd in the order), then newest first."
+   "rank": 2,
+   "rank_reason": "2nd of 5 in Needs you. Cards sort by category (Unusual move is 2nd in the order), then newest first."
+  },
+  {
+   "id": "KEC:price_move:2026-11-30",
+   "symbol": "KEC",
+   "company": "KEC International Limited",
+   "category": "price_move",
+   "category_label": "Unusual move",
+   "tier": "needs_you",
+   "time": "2026-11-30T15:30:00+05:30",
+   "headline": "Unusual volume",
+   "why": [
+    {
+     "text": "30 Nov: Traded 6.2× its average volume of the previous 20 sessions, beyond your 2× threshold.",
+     "evidence": "NSE bhavcopy files 29 Oct – 30 Nov 2026"
+    }
+   ],
+   "filings": [],
+   "moves": [
+    {
+     "day": "2026-11-30",
+     "close": 295.6,
+     "prev_close": 292.45,
+     "change_pct": 1.0771071978115998,
+     "volume": 17112758,
+     "avg_volume": 2781958.55,
+     "volume_multiple": 6.15133464156035,
+     "source_url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261130_F_0000.csv.zip",
+     "lookback": [
+      {
+       "day": "2026-10-29",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261029_F_0000.csv.zip",
+       "volume": 1237721
+      },
+      {
+       "day": "2026-10-30",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261030_F_0000.csv.zip",
+       "volume": 1258919
+      },
+      {
+       "day": "2026-11-02",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261102_F_0000.csv.zip",
+       "volume": 1745671
+      },
+      {
+       "day": "2026-11-03",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261103_F_0000.csv.zip",
+       "volume": 15348314
+      },
+      {
+       "day": "2026-11-04",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261104_F_0000.csv.zip",
+       "volume": 11226413
+      },
+      {
+       "day": "2026-11-05",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261105_F_0000.csv.zip",
+       "volume": 3987040
+      },
+      {
+       "day": "2026-11-06",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261106_F_0000.csv.zip",
+       "volume": 1565166
+      },
+      {
+       "day": "2026-11-09",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261109_F_0000.csv.zip",
+       "volume": 612560
+      },
+      {
+       "day": "2026-11-11",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261111_F_0000.csv.zip",
+       "volume": 2785307
+      },
+      {
+       "day": "2026-11-12",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261112_F_0000.csv.zip",
+       "volume": 1156205
+      },
+      {
+       "day": "2026-11-13",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261113_F_0000.csv.zip",
+       "volume": 1115721
+      },
+      {
+       "day": "2026-11-16",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261116_F_0000.csv.zip",
+       "volume": 1142188
+      },
+      {
+       "day": "2026-11-17",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261117_F_0000.csv.zip",
+       "volume": 745483
+      },
+      {
+       "day": "2026-11-18",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261118_F_0000.csv.zip",
+       "volume": 1001603
+      },
+      {
+       "day": "2026-11-19",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261119_F_0000.csv.zip",
+       "volume": 2881505
+      },
+      {
+       "day": "2026-11-20",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261120_F_0000.csv.zip",
+       "volume": 2536597
+      },
+      {
+       "day": "2026-11-23",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261123_F_0000.csv.zip",
+       "volume": 1448257
+      },
+      {
+       "day": "2026-11-25",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261125_F_0000.csv.zip",
+       "volume": 1540341
+      },
+      {
+       "day": "2026-11-26",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261126_F_0000.csv.zip",
+       "volume": 709240
+      },
+      {
+       "day": "2026-11-27",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261127_F_0000.csv.zip",
+       "volume": 1594920
+      }
+     ],
+     "price_hit": false,
+     "volume_hit": true,
+     "caveats": []
+    }
+   ],
+   "related": [
+    "Orders & business update"
+   ],
+   "rank": 3,
+   "rank_reason": "3rd of 5 in Needs you. Cards sort by category (Unusual move is 2nd in the order), then newest first."
   },
   {
    "id": "BAJAJFINSV:price_move:2026-11-25",
@@ -382,8 +779,42 @@
     }
    ],
    "related": [],
-   "rank": 2,
-   "rank_reason": "2nd of 2 in Needs you. Cards sort by category (Unusual move is 2nd in the order), then newest first."
+   "rank": 4,
+   "rank_reason": "4th of 5 in Needs you. Cards sort by category (Unusual move is 2nd in the order), then newest first."
+  },
+  {
+   "id": "ALKEM:material_event:106874669",
+   "symbol": "ALKEM",
+   "company": "Alkem Laboratories Limited",
+   "category": "material_event",
+   "category_label": "Material event",
+   "tier": "needs_you",
+   "time": "2026-11-30T20:27:27+05:30",
+   "headline": "The Company has received the forensic audit report dated 30th November, 2026 from Grant Thornton Bharat LLP and accordingly a summary of the key findings of the report is enclosed as Annexure",
+   "why": [
+    {
+     "text": "The company itself flagged this as a material event.",
+     "evidence": "NSE subject \"Final forensic audit report\""
+    }
+   ],
+   "filings": [
+    {
+     "id": "106874669",
+     "time": "2026-11-30T20:27:27+05:30",
+     "subject": "Final forensic audit report",
+     "headline": "The Company has received the forensic audit report dated 30th November, 2026 from Grant Thornton Bharat LLP and accordingly a summary of the key findings of the report is enclosed as Annexure",
+     "nse_summary": "Alkem Laboratories Limited has informed the Exchange that the Company has received the forensic audit report dated 30th November, 2026 from Grant Thornton Bharat LLP and accordingly a summary of the key findings of the report is enclosed as Annexure.",
+     "url": "https://nsearchives.nseindia.in/corporate/ALKEM_30112026202652_Reg30Updateonforensicaudit30112026signed.pdf",
+     "size": "296.87 KB",
+     "category": "material_event",
+     "tier": "needs_you",
+     "reason": "The company itself flagged this as a material event.",
+     "evidence": "NSE subject \"Final forensic audit report\""
+    }
+   ],
+   "related": [],
+   "rank": 5,
+   "rank_reason": "5th of 5 in Needs you. Cards sort by category (Material event is 6th in the order), then newest first."
   },
   {
    "id": "SUNPHARMA:results:106872055",
@@ -419,11 +850,46 @@
     "status": "pending",
     "reason": "NSE has not published the structured (XBRL) copy of these results yet. The results PDF is linked below."
    },
-   "related": [
-    "Credit rating"
-   ],
+   "related": [],
    "rank": 1,
-   "rank_reason": "1st of 7 in Worth knowing. Cards sort by category (Results is 1st in the order), then newest first."
+   "rank_reason": "1st of 8 in Worth knowing. Cards sort by category (Results is 1st in the order), then newest first."
+  },
+  {
+   "id": "HAL:management_change:106874184",
+   "symbol": "HAL",
+   "company": "Hindustan Aeronautics Limited",
+   "category": "management_change",
+   "category_label": "Management change",
+   "tier": "worth_knowing",
+   "time": "2026-11-30T15:38:00+05:30",
+   "headline": "Change in Director(s) of the company",
+   "why": [
+    {
+     "text": "A change below the top roles (director, KMP or senior management).",
+     "evidence": "NSE subject \"Change in Director(s)\""
+    }
+   ],
+   "filings": [
+    {
+     "id": "106874184",
+     "time": "2026-11-30T15:38:00+05:30",
+     "subject": "Change in Director(s)",
+     "headline": "Change in Director(s) of the company",
+     "nse_summary": "Hindustan Aeronautics Limited has informed the Exchange regarding Change in Director(s) of the company.",
+     "url": "https://nsearchives.nseindia.in/corporate/HAL_30112026153745_ChangeInMngt_30112026.pdf",
+     "size": "220.40 KB",
+     "category": "management_change",
+     "tier": "worth_knowing",
+     "reason": "A change below the top roles (director, KMP or senior management).",
+     "evidence": "NSE subject \"Change in Director(s)\""
+    }
+   ],
+   "profile": null,
+   "related": [
+    "Unusual move"
+   ],
+   "rank": 2,
+   "rank_reason": "2nd of 8 in Worth knowing. Cards sort by category (Management change is 3rd in the order), then newest first."
   },
   {
    "id": "HDFCBANK:management_change:106870715",
@@ -438,9 +904,26 @@
     {
      "text": "A change below the top roles (director, KMP or senior management).",
      "evidence": "NSE subject \"Change in Director(s)\""
+    },
+    {
+     "text": "2 filings from HDFCBANK about management change in this window are grouped into one card.",
+     "evidence": null
     }
    ],
    "filings": [
+    {
+     "id": "106874671",
+     "time": "2026-11-30T20:39:12+05:30",
+     "subject": "Change in Management",
+     "headline": "Change in Management",
+     "nse_summary": "HDFC Bank Limited has informed the Exchange about change in Management",
+     "url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_30112026203613_Stock_exchange_intimation_-_Srini_V.pdf",
+     "size": "286.34 KB",
+     "category": "management_change",
+     "tier": "worth_knowing",
+     "reason": "A change below the top roles (director, KMP or senior management).",
+     "evidence": "NSE subject \"Change in Management\""
+    },
     {
      "id": "106870715",
      "time": "2026-11-25T18:01:30+05:30",
@@ -457,8 +940,8 @@
    ],
    "profile": null,
    "related": [],
-   "rank": 2,
-   "rank_reason": "2nd of 7 in Worth knowing. Cards sort by category (Management change is 3rd in the order), then newest first."
+   "rank": 3,
+   "rank_reason": "3rd of 8 in Worth knowing. Cards sort by category (Management change is 3rd in the order), then newest first."
   },
   {
    "id": "DIXON:management_change:106869612",
@@ -496,47 +979,113 @@
     "url": "https://nsearchives.nseindia.in/corporate/DIXON_24112026150148_Reg30DisclosureArunaJayanthi24112026.pdf",
     "filing": "Appointment of Ms Aruna Jayanthi (DIN: 00817860) as Other of the company w.e.f. November 24, 2026"
    },
-   "related": [
-    "Unclassified"
-   ],
-   "rank": 3,
-   "rank_reason": "3rd of 7 in Worth knowing. Cards sort by category (Management change is 3rd in the order), then newest first."
+   "related": [],
+   "rank": 4,
+   "rank_reason": "4th of 8 in Worth knowing. Cards sort by category (Management change is 3rd in the order), then newest first."
   },
   {
-   "id": "SUNPHARMA:credit_rating:106869300",
-   "symbol": "SUNPHARMA",
-   "company": "Sun Pharmaceutical Industries Limited",
-   "category": "credit_rating",
-   "category_label": "Credit rating",
+   "id": "KEC:orders_business:106873329",
+   "symbol": "KEC",
+   "company": "KEC International Limited",
+   "category": "orders_business",
+   "category_label": "Orders & business update",
    "tier": "worth_knowing",
-   "time": "2026-11-23T20:35:37+05:30",
-   "headline": "Credit Rating",
+   "time": "2026-11-28T07:11:16+05:30",
+   "headline": "KEC International wins New Orders of Rs. 1,407 crores",
    "why": [
     {
-     "text": "A rating action without a downgrade.",
-     "evidence": "NSE subject \"Credit Rating\""
+     "text": "Business news from the company: orders, launches, tie-ups.",
+     "evidence": "NSE subject \"Bagging/Receiving of orders/contracts\""
     }
    ],
    "filings": [
     {
-     "id": "106869300",
-     "time": "2026-11-23T20:35:37+05:30",
-     "subject": "Credit Rating",
-     "headline": "Credit Rating",
-     "nse_summary": "Sun Pharmaceutical Industries Limited has informed the Exchange about Credit Rating",
-     "url": "https://nsearchives.nseindia.in/corporate/SUNSEC_23112026203508_Intimation_to_SE_-_GTC_SP_Credit_Rating.pdf",
-     "size": "393.41 KB",
-     "category": "credit_rating",
+     "id": "106873329",
+     "time": "2026-11-28T07:11:16+05:30",
+     "subject": "Bagging/Receiving of orders/contracts",
+     "headline": "KEC International wins New Orders of Rs. 1,407 crores",
+     "nse_summary": "KEC International wins New Orders of Rs. 1,407 crores",
+     "url": "https://nsearchives.nseindia.in/corporate/KEC_28112026071011_PressRelease.pdf",
+     "size": "520.98 KB",
+     "category": "orders_business",
      "tier": "worth_knowing",
-     "reason": "A rating action without a downgrade.",
-     "evidence": "NSE subject \"Credit Rating\""
+     "reason": "Business news from the company: orders, launches, tie-ups.",
+     "evidence": "NSE subject \"Bagging/Receiving of orders/contracts\""
     }
    ],
    "related": [
-    "Results"
+    "Unusual move"
    ],
-   "rank": 4,
-   "rank_reason": "4th of 7 in Worth knowing. Cards sort by category (Credit rating is 9th in the order), then newest first."
+   "rank": 5,
+   "rank_reason": "5th of 8 in Worth knowing. Cards sort by category (Orders & business update is 12th in the order), then newest first."
+  },
+  {
+   "id": "NATIONALUM:unclassified:106874007",
+   "symbol": "NATIONALUM",
+   "company": "National Aluminium Company Limited",
+   "category": "unclassified",
+   "category_label": "Unclassified",
+   "tier": "worth_knowing",
+   "time": "2026-11-30T12:07:38+05:30",
+   "headline": "Imposition of fine by BSE and NSE",
+   "why": [
+    {
+     "text": "No rule matched, so it is shown rather than hidden.",
+     "evidence": "NSE subject \"General Updates\""
+    }
+   ],
+   "filings": [
+    {
+     "id": "106874007",
+     "time": "2026-11-30T12:07:38+05:30",
+     "subject": "General Updates",
+     "headline": "Imposition of fine by BSE and NSE",
+     "nse_summary": "National Aluminium Company Limited has informed the Exchange about Imposition of fine by BSE and NSE.",
+     "url": "https://nsearchives.nseindia.in/corporate/bharatsahu_30112026120641_SELETTER.pdf",
+     "size": "792.61 KB",
+     "category": "unclassified",
+     "tier": "worth_knowing",
+     "reason": "No rule matched, so it is shown rather than hidden.",
+     "evidence": "NSE subject \"General Updates\""
+    }
+   ],
+   "related": [],
+   "rank": 6,
+   "rank_reason": "6th of 8 in Worth knowing. Cards sort by category (Unclassified is 20th in the order), then newest first."
+  },
+  {
+   "id": "IRCTC:unclassified:106873999",
+   "symbol": "IRCTC",
+   "company": "Indian Railway Catering And Tourism Corporation Limited",
+   "category": "unclassified",
+   "category_label": "Unclassified",
+   "tier": "worth_knowing",
+   "time": "2026-11-30T11:52:16+05:30",
+   "headline": "Disclosure of event or information under Regulation 30 of SEBI (LODR) Regulations, 2015",
+   "why": [
+    {
+     "text": "No rule matched, so it is shown rather than hidden.",
+     "evidence": "NSE subject \"General Updates\""
+    }
+   ],
+   "filings": [
+    {
+     "id": "106873999",
+     "time": "2026-11-30T11:52:16+05:30",
+     "subject": "General Updates",
+     "headline": "Disclosure of event or information under Regulation 30 of SEBI (LODR) Regulations, 2015",
+     "nse_summary": "Indian Railway Catering And Tourism Corporation Limited has informed the Exchange about disclosure of event or information under Regulation 30 of SEBI (LODR) Regulations, 2015",
+     "url": "https://nsearchives.nseindia.in/corporate/IRCTC_30112026115127_STXpenaltynoticesQ2FY27.pdf",
+     "size": "441.42 KB",
+     "category": "unclassified",
+     "tier": "worth_knowing",
+     "reason": "No rule matched, so it is shown rather than hidden.",
+     "evidence": "NSE subject \"General Updates\""
+    }
+   ],
+   "related": [],
+   "rank": 7,
+   "rank_reason": "7th of 8 in Worth knowing. Cards sort by category (Unclassified is 20th in the order), then newest first."
   },
   {
    "id": "INFY:unclassified:106870398",
@@ -586,87 +1135,59 @@
     }
    ],
    "related": [],
-   "rank": 5,
-   "rank_reason": "5th of 7 in Worth knowing. Cards sort by category (Unclassified is 20th in the order), then newest first."
-  },
-  {
-   "id": "NATIONALUM:unclassified:106869252",
-   "symbol": "NATIONALUM",
-   "company": "National Aluminium Company Limited",
-   "category": "unclassified",
-   "category_label": "Unclassified",
-   "tier": "worth_knowing",
-   "time": "2026-11-23T19:32:18+05:30",
-   "headline": "Incorporation of NLC NALCO Power Private Limited",
-   "why": [
-    {
-     "text": "No rule matched, so it is shown rather than hidden.",
-     "evidence": "NSE subject \"General Updates\""
-    }
-   ],
-   "filings": [
-    {
-     "id": "106869252",
-     "time": "2026-11-23T19:32:18+05:30",
-     "subject": "General Updates",
-     "headline": "Incorporation of NLC NALCO Power Private Limited",
-     "nse_summary": "National Aluminium Company Limited has informed the Exchange about Incorporation of NLC NALCO Power Private Limited",
-     "url": "https://nsearchives.nseindia.in/corporate/bharatsahu_23112026193151_SELETTERJVC.pdf",
-     "size": "1.04 MB",
-     "category": "unclassified",
-     "tier": "worth_knowing",
-     "reason": "No rule matched, so it is shown rather than hidden.",
-     "evidence": "NSE subject \"General Updates\""
-    }
-   ],
-   "related": [],
-   "rank": 6,
-   "rank_reason": "6th of 7 in Worth knowing. Cards sort by category (Unclassified is 20th in the order), then newest first."
-  },
-  {
-   "id": "DIXON:unclassified:106868327",
-   "symbol": "DIXON",
-   "company": "Dixon Technologies (India) Limited",
-   "category": "unclassified",
-   "category_label": "Unclassified",
-   "tier": "worth_knowing",
-   "time": "2026-11-21T20:31:34+05:30",
-   "headline": "Update on Asset Purchase Agreement executed between Dixon Technologies (India) Limited and Vimal Plast (India) Private Limited",
-   "why": [
-    {
-     "text": "No rule matched, so it is shown rather than hidden.",
-     "evidence": "NSE subject \"Updates\""
-    }
-   ],
-   "filings": [
-    {
-     "id": "106868327",
-     "time": "2026-11-21T20:31:34+05:30",
-     "subject": "Updates",
-     "headline": "Update on Asset Purchase Agreement executed between Dixon Technologies (India) Limited and Vimal Plast (India) Private Limited",
-     "nse_summary": "Dixon Technologies (India) Limited has informed the Exchange regarding 'Update on Asset Purchase Agreement executed between Dixon Technologies (India) Limited and Vimal Plast (India) Private Limited'.",
-     "url": "https://nsearchives.nseindia.in/corporate/DIXON_21112026203112_VimalClosingAnnouncement21112026.pdf",
-     "size": "325.94 KB",
-     "category": "unclassified",
-     "tier": "worth_knowing",
-     "reason": "No rule matched, so it is shown rather than hidden.",
-     "evidence": "NSE subject \"Updates\""
-    }
-   ],
-   "related": [
-    "Management change"
-   ],
-   "rank": 7,
-   "rank_reason": "7th of 7 in Worth knowing. Cards sort by category (Unclassified is 20th in the order), then newest first."
+   "rank": 8,
+   "rank_reason": "8th of 8 in Worth knowing. Cards sort by category (Unclassified is 20th in the order), then newest first."
   }
  ],
  "routine": {
-  "count": 11,
+  "count": 16,
   "groups": [
    {
     "label": "Investor meetings",
     "reason": "Schedules of analyst and investor meetings.",
     "items": [
+     {
+      "id": "106874408",
+      "time": "2026-11-30T17:36:08+05:30",
+      "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
+      "headline": "Intimation of schedule of Analyst / Institutional Investors Meeting",
+      "nse_summary": "Trent Limited has informed the Exchange about Intimation of schedule of Analyst / Institutional Investors Meeting",
+      "url": "https://nsearchives.nseindia.in/corporate/TRENT_30112026173423_InvestorAnalystMeeting30112026.pdf",
+      "size": "3.20 MB",
+      "category": "investor_meetings",
+      "tier": "routine",
+      "reason": "Schedules of analyst and investor meetings.",
+      "evidence": "NSE subject \"Analysts/Institutional Investor Meet/Con. Call Updates\"",
+      "symbol": "TRENT"
+     },
+     {
+      "id": "106874244",
+      "time": "2026-11-30T16:09:53+05:30",
+      "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
+      "headline": "State Bank Of India has informed the Exchange about",
+      "nse_summary": "State Bank Of India has informed the Exchange about",
+      "url": "https://nsearchives.nseindia.in/corporate/SBIN1_30112026160944_MeetOutcome30112026_SE_dsc.pdf",
+      "size": "230.12 KB",
+      "category": "investor_meetings",
+      "tier": "routine",
+      "reason": "Schedules of analyst and investor meetings.",
+      "evidence": "NSE subject \"Analysts/Institutional Investor Meet/Con. Call Updates\"",
+      "symbol": "SBIN"
+     },
+     {
+      "id": "106873607",
+      "time": "2026-11-29T13:27:53+05:30",
+      "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
+      "headline": "Schedule of meet",
+      "nse_summary": "Dixon Technologies (India) Limited has informed the Exchange about Schedule of meet",
+      "url": "https://nsearchives.nseindia.in/corporate/DIXON_29112026132725_InvestorMeetIntimation29112026.pdf",
+      "size": "623.15 KB",
+      "category": "investor_meetings",
+      "tier": "routine",
+      "reason": "Schedules of analyst and investor meetings.",
+      "evidence": "NSE subject \"Analysts/Institutional Investor Meet/Con. Call Updates\"",
+      "symbol": "DIXON"
+     },
      {
       "id": "106872655",
       "time": "2026-11-27T14:18:49+05:30",
@@ -764,42 +1285,84 @@
       "reason": "Schedules of analyst and investor meetings.",
       "evidence": "NSE subject \"Analysts/Institutional Investor Meet/Con. Call Updates\"",
       "symbol": "MEDANTA"
-     },
-     {
-      "id": "106869096",
-      "time": "2026-11-23T17:57:34+05:30",
-      "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
-      "headline": "Schedule of meet",
-      "nse_summary": "State Bank Of India has informed the Exchange about Schedule of meet",
-      "url": "https://nsearchives.nseindia.in/corporate/SBIN_23112026175710_BSE_NSE_InvestorMeet_Intimation_23112026.pdf",
-      "size": "258.14 KB",
-      "category": "investor_meetings",
-      "tier": "routine",
-      "reason": "Schedules of analyst and investor meetings.",
-      "evidence": "NSE subject \"Analysts/Institutional Investor Meet/Con. Call Updates\"",
-      "symbol": "SBIN"
-     },
-     {
-      "id": "106869094",
-      "time": "2026-11-23T17:56:51+05:30",
-      "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
-      "headline": "Analyst/Institutional Investor Meet",
-      "nse_summary": "Dixon Technologies (India) Limited has informed the Exchange about Analyst/Institutional Investor Meet",
-      "url": "https://nsearchives.nseindia.in/corporate/DIXON_23112026175353_InvestorMeetOutcome23112026.pdf",
-      "size": "618.37 KB",
-      "category": "investor_meetings",
-      "tier": "routine",
-      "reason": "Schedules of analyst and investor meetings.",
-      "evidence": "NSE subject \"Analysts/Institutional Investor Meet/Con. Call Updates\"",
-      "symbol": "DIXON"
      }
     ],
-    "count": 9
+    "count": 10
    },
    {
     "label": "Routine paperwork",
     "reason": "Routine compliance paperwork.",
     "items": [
+     {
+      "id": "106874928",
+      "time": "2026-12-01T07:59:52+05:30",
+      "subject": "ESOP/ESOS/ESPS",
+      "headline": "Allotment of 283474 Shares",
+      "nse_summary": "Infosys Limited has informed the Exchange regarding Allotment of 283474 Shares.",
+      "url": "https://nsearchives.nseindia.in/corporate/Infosys_01122026075915_ESOP_Allotment_Batch102.pdf",
+      "size": "3.15 MB",
+      "category": "routine_paperwork",
+      "tier": "routine",
+      "reason": "Routine compliance paperwork.",
+      "evidence": "NSE subject \"ESOP/ESOS/ESPS\"",
+      "symbol": "INFY"
+     },
+     {
+      "id": "106874756",
+      "time": "2026-11-30T22:53:10+05:30",
+      "subject": "Updates",
+      "headline": "Change in the Corporate Office address of KFin Technologies Limited, Registrar and Transfer Agent (RTA) of the Company with effect from December 1, 2026",
+      "nse_summary": "Change in the Corporate Office address of KFin Technologies Limited, Registrar and Transfer Agent (RTA) of the Company with effect from December 1, 2026.",
+      "url": "https://nsearchives.nseindia.in/corporate/kavinavora_30112026225231_SE_30112026.pdf",
+      "size": "188.66 KB",
+      "category": "routine_paperwork",
+      "tier": "routine",
+      "reason": "Routine administration (registrar, CIN, demat, notices).",
+      "evidence": "NSE subject \"Updates\"; summary is about routine administration",
+      "symbol": "RELIANCE"
+     },
+     {
+      "id": "106874185",
+      "time": "2026-11-30T15:39:28+05:30",
+      "subject": "Address Change",
+      "headline": "Change in Corporate Office address of the Registrar and Share Transfer Agent (RTA) of the Bank",
+      "nse_summary": "SBIN: State Bank Of India has informed the Exchange regarding change in Corporate Office address of the Registrar and Share Transfer Agent (RTA) of the Bank.",
+      "url": "https://nsearchives.nseindia.in/corporate/SBIN1_30112026153905_RTA_AddressChange_SE_dsc.pdf",
+      "size": "207.39 KB",
+      "category": "routine_paperwork",
+      "tier": "routine",
+      "reason": "Routine compliance paperwork.",
+      "evidence": "NSE subject \"Address Change\"",
+      "symbol": "SBIN"
+     },
+     {
+      "id": "106874024",
+      "time": "2026-11-30T12:26:11+05:30",
+      "subject": "ESOP/ESOS/ESPS",
+      "headline": "Allotment of 1194520 Shares",
+      "nse_summary": "HDFC Bank Limited has informed the Exchange regarding Allotment of 1194520 Shares.",
+      "url": "https://nsearchives.nseindia.in/corporate/HDFCBANK_30112026122539_SELetterESOP30112026.pdf",
+      "size": "279.15 KB",
+      "category": "routine_paperwork",
+      "tier": "routine",
+      "reason": "Routine compliance paperwork.",
+      "evidence": "NSE subject \"ESOP/ESOS/ESPS\"",
+      "symbol": "HDFCBANK"
+     },
+     {
+      "id": "106873953",
+      "time": "2026-11-30T11:43:11+05:30",
+      "subject": "Copy of Newspaper Publication",
+      "headline": "Copy of Newspaper Publication",
+      "nse_summary": "Alkem Laboratories Limited has informed the Exchange about Copy of Newspaper Publication",
+      "url": "https://nsearchives.nseindia.in/corporate/ALKEM_30112026114301_Alkem_NewspaperPublication_signed.pdf",
+      "size": "15.52 MB",
+      "category": "routine_paperwork",
+      "tier": "routine",
+      "reason": "Routine compliance paperwork.",
+      "evidence": "NSE subject \"Copy of Newspaper Publication\"",
+      "symbol": "ALKEM"
+     },
      {
       "id": "106872810",
       "time": "2026-11-27T16:12:40+05:30",
@@ -813,33 +1376,14 @@
       "reason": "Routine compliance paperwork.",
       "evidence": "NSE subject \"Copy of Newspaper Publication\"",
       "symbol": "HDFCBANK"
-     },
-     {
-      "id": "106868122",
-      "time": "2026-11-21T12:47:03+05:30",
-      "subject": "Copy of Newspaper Publication",
-      "headline": "Newspaper Advertisements about opening of Special Window for transfer of physical shares",
-      "nse_summary": "Newspaper Advertisements about opening of Special Window for transfer of physical shares",
-      "url": "https://nsearchives.nseindia.in/corporate/SUNSEC_21112026124625_SEIntimationSpecialWindow21112026_signed.pdf",
-      "size": "1.55 MB",
-      "category": "routine_paperwork",
-      "tier": "routine",
-      "reason": "Routine compliance paperwork.",
-      "evidence": "NSE subject \"Copy of Newspaper Publication\"",
-      "symbol": "SUNPHARMA"
      }
     ],
-    "count": 2
+    "count": 6
    }
   ]
  },
  "price_check": {
   "sessions": [
-   {
-    "day": "2026-11-23",
-    "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261123_F_0000.csv.zip",
-    "stocks": 18
-   },
    {
     "day": "2026-11-25",
     "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261125_F_0000.csv.zip",
@@ -854,10 +1398,15 @@
     "day": "2026-11-27",
     "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261127_F_0000.csv.zip",
     "stocks": 18
+   },
+   {
+    "day": "2026-11-30",
+    "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261130_F_0000.csv.zip",
+    "stocks": 18
    }
   ],
   "stocks": 18,
-  "hits": 2
+  "hits": 5
  },
  "ranking": {
   "tiers": [
@@ -919,7 +1468,7 @@
    }
   ],
   "cards_with_extracts": 0,
-  "filings_waiting": 4,
+  "filings_waiting": 6,
   "claims_shown": 0,
   "claims_discarded": 0,
   "spend": {
