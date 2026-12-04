@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-02T16:33:06.329966+05:30",
+ "generated_at": "2026-12-05T02:34:27.803905+05:30",
  "window": {
   "key": "24h",
   "label": "Last 24 hours",
-  "start": "2026-12-01T16:33:06.329966+05:30",
-  "end": "2026-12-02T16:33:06.329966+05:30"
+  "start": "2026-12-04T02:34:27.803905+05:30",
+  "end": "2026-12-05T02:34:27.803905+05:30"
  },
  "windows": [
   {
@@ -104,56 +104,194 @@
   "volume_lookback_sessions": 20
  },
  "counts": {
-  "needs_you": 0,
+  "needs_you": 1,
   "worth_knowing": 2,
-  "routine_filings": 3,
-  "filings": 5,
-  "companies": 5
+  "routine_filings": 1,
+  "filings": 3,
+  "companies": 3
  },
  "cards": [
   {
-   "id": "INFY:unclassified:106876000",
-   "symbol": "INFY",
-   "company": "Infosys Limited",
-   "category": "unclassified",
-   "category_label": "Unclassified",
-   "tier": "worth_knowing",
-   "time": "2026-12-01T20:36:01+05:30",
-   "headline": "Investor Conference",
+   "id": "DIXON:price_move:2026-12-04",
+   "symbol": "DIXON",
+   "company": "Dixon Technologies (India) Limited",
+   "category": "price_move",
+   "category_label": "Unusual move",
+   "tier": "needs_you",
+   "time": "2026-12-04T15:30:00+05:30",
+   "headline": "Unusual volume",
    "why": [
     {
-     "text": "No rule matched, so it is shown rather than hidden.",
-     "evidence": "NSE subject \"Updates\""
+     "text": "04 Dec: Traded 2.1× its average volume of the previous 20 sessions, beyond your 2× threshold.",
+     "evidence": "NSE bhavcopy files 04 Nov – 04 Dec 2026"
     }
    ],
-   "filings": [
+   "filings": [],
+   "moves": [
     {
-     "id": "106876000",
-     "time": "2026-12-01T20:36:01+05:30",
-     "subject": "Updates",
-     "headline": "Investor Conference",
-     "nse_summary": "Infosys Limited has informed the Exchange regarding 'Investor Conference'.",
-     "url": "https://nsearchives.nseindia.in/corporate/Infosys_01122026203548_SE_filing_Investor_conference_01122026.pdf",
-     "size": "3.11 MB",
-     "category": "unclassified",
-     "tier": "worth_knowing",
-     "reason": "No rule matched, so it is shown rather than hidden.",
-     "evidence": "NSE subject \"Updates\""
+     "day": "2026-12-04",
+     "close": 12785.0,
+     "prev_close": 13200.0,
+     "change_pct": -3.143939393939399,
+     "volume": 625999,
+     "avg_volume": 294977.6,
+     "volume_multiple": 2.1221916511626646,
+     "source_url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261204_F_0000.csv.zip",
+     "lookback": [
+      {
+       "day": "2026-11-04",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261104_F_0000.csv.zip",
+       "volume": 249033
+      },
+      {
+       "day": "2026-11-05",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261105_F_0000.csv.zip",
+       "volume": 329831
+      },
+      {
+       "day": "2026-11-06",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261106_F_0000.csv.zip",
+       "volume": 227053
+      },
+      {
+       "day": "2026-11-09",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261109_F_0000.csv.zip",
+       "volume": 171649
+      },
+      {
+       "day": "2026-11-11",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261111_F_0000.csv.zip",
+       "volume": 352841
+      },
+      {
+       "day": "2026-11-12",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261112_F_0000.csv.zip",
+       "volume": 296032
+      },
+      {
+       "day": "2026-11-13",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261113_F_0000.csv.zip",
+       "volume": 196350
+      },
+      {
+       "day": "2026-11-16",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261116_F_0000.csv.zip",
+       "volume": 224916
+      },
+      {
+       "day": "2026-11-17",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261117_F_0000.csv.zip",
+       "volume": 374964
+      },
+      {
+       "day": "2026-11-18",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261118_F_0000.csv.zip",
+       "volume": 258061
+      },
+      {
+       "day": "2026-11-19",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261119_F_0000.csv.zip",
+       "volume": 319336
+      },
+      {
+       "day": "2026-11-20",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261120_F_0000.csv.zip",
+       "volume": 218855
+      },
+      {
+       "day": "2026-11-23",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261123_F_0000.csv.zip",
+       "volume": 475555
+      },
+      {
+       "day": "2026-11-25",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261125_F_0000.csv.zip",
+       "volume": 499774
+      },
+      {
+       "day": "2026-11-26",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261126_F_0000.csv.zip",
+       "volume": 413125
+      },
+      {
+       "day": "2026-11-27",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261127_F_0000.csv.zip",
+       "volume": 412746
+      },
+      {
+       "day": "2026-11-30",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261130_F_0000.csv.zip",
+       "volume": 206611
+      },
+      {
+       "day": "2026-12-01",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261201_F_0000.csv.zip",
+       "volume": 273381
+      },
+      {
+       "day": "2026-12-02",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261202_F_0000.csv.zip",
+       "volume": 171169
+      },
+      {
+       "day": "2026-12-03",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261203_F_0000.csv.zip",
+       "volume": 228270
+      }
+     ],
+     "price_hit": false,
+     "volume_hit": true,
+     "caveats": []
     }
    ],
    "related": [],
    "rank": 1,
-   "rank_reason": "1st of 2 in Worth knowing. Cards sort by category (Unclassified is 20th in the order), then newest first."
+   "rank_reason": "1st of 1 in Needs you. Cards sort by category (Unusual move is 2nd in the order), then newest first."
   },
   {
-   "id": "MEDANTA:unclassified:106875654",
-   "symbol": "MEDANTA",
-   "company": "Global Health Limited",
+   "id": "HAL:management_change:106878996",
+   "symbol": "HAL",
+   "company": "Hindustan Aeronautics Limited",
+   "category": "management_change",
+   "category_label": "Management change",
+   "tier": "worth_knowing",
+   "time": "2026-12-04T17:21:51+05:30",
+   "headline": "Change in Management",
+   "why": [
+    {
+     "text": "A change below the top roles (director, KMP or senior management).",
+     "evidence": "NSE subject \"Change in Management\""
+    }
+   ],
+   "filings": [
+    {
+     "id": "106878996",
+     "time": "2026-12-04T17:21:51+05:30",
+     "subject": "Change in Management",
+     "headline": "Change in Management",
+     "nse_summary": "Hindustan Aeronautics Limited has informed the Exchange about change in Management",
+     "url": "https://nsearchives.nseindia.in/corporate/HAL_04122026172142_changeinmngt_04122026.pdf",
+     "size": "219.92 KB",
+     "category": "management_change",
+     "tier": "worth_knowing",
+     "reason": "A change below the top roles (director, KMP or senior management).",
+     "evidence": "NSE subject \"Change in Management\""
+    }
+   ],
+   "profile": null,
+   "related": [],
+   "rank": 1,
+   "rank_reason": "1st of 2 in Worth knowing. Cards sort by category (Management change is 3rd in the order), then newest first."
+  },
+  {
+   "id": "IRCTC:unclassified:106879201",
+   "symbol": "IRCTC",
+   "company": "Indian Railway Catering And Tourism Corporation Limited",
    "category": "unclassified",
    "category_label": "Unclassified",
    "tier": "worth_knowing",
-   "time": "2026-12-01T17:11:41+05:30",
-   "headline": "General Updates",
+   "time": "2026-12-04T19:02:52+05:30",
+   "headline": "Broad Guidelines for Management of Onboard catering services in Vande Bharat Trainson Trial basis",
    "why": [
     {
      "text": "No rule matched, so it is shown rather than hidden.",
@@ -162,13 +300,13 @@
    ],
    "filings": [
     {
-     "id": "106875654",
-     "time": "2026-12-01T17:11:41+05:30",
+     "id": "106879201",
+     "time": "2026-12-04T19:02:52+05:30",
      "subject": "General Updates",
-     "headline": "General Updates",
-     "nse_summary": "Global Health Limited has informed the Exchange about General Updates",
-     "url": "https://nsearchives.nseindia.in/corporate/MEDANTA21_01122026171122_GHLESGRATINGDECEMBER012026Signed.pdf",
-     "size": "432.45 KB",
+     "headline": "Broad Guidelines for Management of Onboard catering services in Vande Bharat Trainson Trial basis",
+     "nse_summary": "Indian Railway Catering And Tourism Corporation Limited has informed the Exchange about Broad Guidelines for Management of Onboard catering services in Vande Bharat Trainson Trial basis.",
+     "url": "https://nsearchives.nseindia.in/corporate/IRCTC_04122026190235_SEintimationCC20041226.pdf",
+     "size": "498.22 KB",
      "category": "unclassified",
      "tier": "worth_knowing",
      "reason": "No rule matched, so it is shown rather than hidden.",
@@ -181,63 +319,41 @@
   }
  ],
  "routine": {
-  "count": 3,
+  "count": 1,
   "groups": [
    {
     "label": "Investor meetings",
     "reason": "Schedules of analyst and investor meetings.",
     "items": [
      {
-      "id": "106875836",
-      "time": "2026-12-01T18:20:28+05:30",
+      "id": "106879087",
+      "time": "2026-12-04T18:09:47+05:30",
       "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
-      "headline": "Outcome of Analyst/ Institutional Investor Meet",
-      "nse_summary": "Dixon Technologies (India) Limited has informed the Exchange about Outcome of Analyst/ Institutional Investor Meet",
-      "url": "https://nsearchives.nseindia.in/corporate/DIXON_01122026182017_InvestorMeetOutcome01122026.pdf",
-      "size": "617.20 KB",
+      "headline": "Analyst/Institutional Investor Meet Outcome",
+      "nse_summary": "Dixon Technologies (India) Limited has informed the Exchange about Analyst/Institutional Investor Meet Outcome",
+      "url": "https://nsearchives.nseindia.in/corporate/DIXON_04122026180903_InvestorMeetOutcome04122026.pdf",
+      "size": "616.61 KB",
       "category": "investor_meetings",
       "tier": "routine",
       "reason": "Schedules of analyst and investor meetings.",
       "evidence": "NSE subject \"Analysts/Institutional Investor Meet/Con. Call Updates\"",
       "symbol": "DIXON"
-     },
-     {
-      "id": "106875778",
-      "time": "2026-12-01T17:57:51+05:30",
-      "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
-      "headline": "Schedule of meet",
-      "nse_summary": "State Bank Of India has informed the Exchange about Schedule of meet",
-      "url": "https://nsearchives.nseindia.in/corporate/SBIN1_01122026175708_BSE_NSE_InvestorMeet_Intimation_01122026_dsc.pdf",
-      "size": "210.87 KB",
-      "category": "investor_meetings",
-      "tier": "routine",
-      "reason": "Schedules of analyst and investor meetings.",
-      "evidence": "NSE subject \"Analysts/Institutional Investor Meet/Con. Call Updates\"",
-      "symbol": "SBIN"
-     },
-     {
-      "id": "106875602",
-      "time": "2026-12-01T16:34:04+05:30",
-      "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
-      "headline": "Intimation of schedule of Analyst / Institutional Investors Meeting",
-      "nse_summary": "Trent Limited has informed the Exchange about Intimation of schedule of Analyst / Institutional Investors Meeting",
-      "url": "https://nsearchives.nseindia.in/corporate/TRENT_01122026163238_InvestorAnalystMeeting1122026.pdf",
-      "size": "3.20 MB",
-      "category": "investor_meetings",
-      "tier": "routine",
-      "reason": "Schedules of analyst and investor meetings.",
-      "evidence": "NSE subject \"Analysts/Institutional Investor Meet/Con. Call Updates\"",
-      "symbol": "TRENT"
      }
     ],
-    "count": 3
+    "count": 1
    }
   ]
  },
  "price_check": {
-  "sessions": [],
+  "sessions": [
+   {
+    "day": "2026-12-04",
+    "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261204_F_0000.csv.zip",
+    "stocks": 18
+   }
+  ],
   "stocks": 18,
-  "hits": 0
+  "hits": 1
  },
  "ranking": {
   "tiers": [
@@ -299,7 +415,7 @@
    }
   ],
   "cards_with_extracts": 0,
-  "filings_waiting": 2,
+  "filings_waiting": 1,
   "claims_shown": 0,
   "claims_discarded": 0,
   "spend": {
