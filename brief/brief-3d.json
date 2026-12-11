@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-10T08:56:21.107365+05:30",
+ "generated_at": "2026-12-11T11:31:20.501781+05:30",
  "window": {
   "key": "3d",
   "label": "Last 3 days",
-  "start": "2026-12-07T08:56:21.107365+05:30",
-  "end": "2026-12-10T08:56:21.107365+05:30"
+  "start": "2026-12-08T11:31:20.501781+05:30",
+  "end": "2026-12-11T11:31:20.501781+05:30"
  },
  "windows": [
   {
@@ -104,13 +104,154 @@
   "volume_lookback_sessions": 20
  },
  "counts": {
-  "needs_you": 3,
-  "worth_knowing": 13,
-  "routine_filings": 9,
-  "filings": 25,
-  "companies": 11
+  "needs_you": 4,
+  "worth_knowing": 12,
+  "routine_filings": 6,
+  "filings": 21,
+  "companies": 10
  },
  "cards": [
+  {
+   "id": "KEC:price_move:2026-12-10",
+   "symbol": "KEC",
+   "company": "KEC International Limited",
+   "category": "price_move",
+   "category_label": "Unusual move",
+   "tier": "needs_you",
+   "time": "2026-12-10T15:30:00+05:30",
+   "headline": "Unusual price and volume",
+   "why": [
+    {
+     "text": "10 Dec: Closed +8.4% on the day, beyond your ±5% threshold.",
+     "evidence": "NSE bhavcopy 10 Dec 2026: close 318.25 vs previous close 293.50"
+    },
+    {
+     "text": "10 Dec: Traded 12.2× its average volume of the previous 20 sessions, beyond your 2× threshold.",
+     "evidence": "NSE bhavcopy files 11 Nov – 10 Dec 2026"
+    }
+   ],
+   "filings": [],
+   "moves": [
+    {
+     "day": "2026-12-10",
+     "close": 318.25,
+     "prev_close": 293.5,
+     "change_pct": 8.432708688245306,
+     "volume": 28390786,
+     "avg_volume": 2321112.1,
+     "volume_multiple": 12.231544525574614,
+     "source_url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261210_F_0000.csv.zip",
+     "lookback": [
+      {
+       "day": "2026-11-11",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261111_F_0000.csv.zip",
+       "volume": 2785307
+      },
+      {
+       "day": "2026-11-12",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261112_F_0000.csv.zip",
+       "volume": 1156205
+      },
+      {
+       "day": "2026-11-13",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261113_F_0000.csv.zip",
+       "volume": 1115721
+      },
+      {
+       "day": "2026-11-16",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261116_F_0000.csv.zip",
+       "volume": 1142188
+      },
+      {
+       "day": "2026-11-17",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261117_F_0000.csv.zip",
+       "volume": 745483
+      },
+      {
+       "day": "2026-11-18",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261118_F_0000.csv.zip",
+       "volume": 1001603
+      },
+      {
+       "day": "2026-11-19",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261119_F_0000.csv.zip",
+       "volume": 2881505
+      },
+      {
+       "day": "2026-11-20",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261120_F_0000.csv.zip",
+       "volume": 2536597
+      },
+      {
+       "day": "2026-11-23",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261123_F_0000.csv.zip",
+       "volume": 1448257
+      },
+      {
+       "day": "2026-11-25",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261125_F_0000.csv.zip",
+       "volume": 1540341
+      },
+      {
+       "day": "2026-11-26",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261126_F_0000.csv.zip",
+       "volume": 709240
+      },
+      {
+       "day": "2026-11-27",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261127_F_0000.csv.zip",
+       "volume": 1594920
+      },
+      {
+       "day": "2026-11-30",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261130_F_0000.csv.zip",
+       "volume": 17112758
+      },
+      {
+       "day": "2026-12-01",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261201_F_0000.csv.zip",
+       "volume": 1765621
+      },
+      {
+       "day": "2026-12-02",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261202_F_0000.csv.zip",
+       "volume": 1206002
+      },
+      {
+       "day": "2026-12-03",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261203_F_0000.csv.zip",
+       "volume": 1070610
+      },
+      {
+       "day": "2026-12-04",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261204_F_0000.csv.zip",
+       "volume": 3212322
+      },
+      {
+       "day": "2026-12-07",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261207_F_0000.csv.zip",
+       "volume": 976087
+      },
+      {
+       "day": "2026-12-08",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261208_F_0000.csv.zip",
+       "volume": 949921
+      },
+      {
+       "day": "2026-12-09",
+       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261209_F_0000.csv.zip",
+       "volume": 1471554
+      }
+     ],
+     "price_hit": true,
+     "volume_hit": true,
+     "caveats": []
+    }
+   ],
+   "related": [],
+   "rank": 1,
+   "rank_reason": "1st of 4 in Needs you. Cards sort by category (Unusual move is 2nd in the order), then newest first."
+  },
   {
    "id": "DIXON:price_move:2026-12-09",
    "symbol": "DIXON",
@@ -122,14 +263,6 @@
    "headline": "Unusual price and volume",
    "why": [
     {
-     "text": "07 Dec: Closed +5.4% on the day, beyond your ±5% threshold.",
-     "evidence": "NSE bhavcopy 07 Dec 2026: close 13,477.00 vs previous close 12,785.00"
-    },
-    {
-     "text": "07 Dec: Traded 2.1× its average volume of the previous 20 sessions, beyond your 2× threshold.",
-     "evidence": "NSE bhavcopy files 05 Nov – 07 Dec 2026"
-    },
-    {
      "text": "09 Dec: Closed -5.6% on the day, beyond your ±5% threshold.",
      "evidence": "NSE bhavcopy 09 Dec 2026: close 12,895.00 vs previous close 13,666.00"
     },
@@ -140,121 +273,6 @@
    ],
    "filings": [],
    "moves": [
-    {
-     "day": "2026-12-07",
-     "close": 13477.0,
-     "prev_close": 12785.0,
-     "change_pct": 5.412592882283929,
-     "volume": 668923,
-     "avg_volume": 313825.9,
-     "volume_multiple": 2.1315098594475472,
-     "source_url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261207_F_0000.csv.zip",
-     "lookback": [
-      {
-       "day": "2026-11-05",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261105_F_0000.csv.zip",
-       "volume": 329831
-      },
-      {
-       "day": "2026-11-06",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261106_F_0000.csv.zip",
-       "volume": 227053
-      },
-      {
-       "day": "2026-11-09",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261109_F_0000.csv.zip",
-       "volume": 171649
-      },
-      {
-       "day": "2026-11-11",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261111_F_0000.csv.zip",
-       "volume": 352841
-      },
-      {
-       "day": "2026-11-12",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261112_F_0000.csv.zip",
-       "volume": 296032
-      },
-      {
-       "day": "2026-11-13",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261113_F_0000.csv.zip",
-       "volume": 196350
-      },
-      {
-       "day": "2026-11-16",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261116_F_0000.csv.zip",
-       "volume": 224916
-      },
-      {
-       "day": "2026-11-17",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261117_F_0000.csv.zip",
-       "volume": 374964
-      },
-      {
-       "day": "2026-11-18",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261118_F_0000.csv.zip",
-       "volume": 258061
-      },
-      {
-       "day": "2026-11-19",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261119_F_0000.csv.zip",
-       "volume": 319336
-      },
-      {
-       "day": "2026-11-20",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261120_F_0000.csv.zip",
-       "volume": 218855
-      },
-      {
-       "day": "2026-11-23",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261123_F_0000.csv.zip",
-       "volume": 475555
-      },
-      {
-       "day": "2026-11-25",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261125_F_0000.csv.zip",
-       "volume": 499774
-      },
-      {
-       "day": "2026-11-26",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261126_F_0000.csv.zip",
-       "volume": 413125
-      },
-      {
-       "day": "2026-11-27",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261127_F_0000.csv.zip",
-       "volume": 412746
-      },
-      {
-       "day": "2026-11-30",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261130_F_0000.csv.zip",
-       "volume": 206611
-      },
-      {
-       "day": "2026-12-01",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261201_F_0000.csv.zip",
-       "volume": 273381
-      },
-      {
-       "day": "2026-12-02",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261202_F_0000.csv.zip",
-       "volume": 171169
-      },
-      {
-       "day": "2026-12-03",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261203_F_0000.csv.zip",
-       "volume": 228270
-      },
-      {
-       "day": "2026-12-04",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261204_F_0000.csv.zip",
-       "volume": 625999
-      }
-     ],
-     "price_hit": true,
-     "volume_hit": true,
-     "caveats": []
-    },
     {
      "day": "2026-12-09",
      "close": 12895.0,
@@ -372,8 +390,8 @@
     }
    ],
    "related": [],
-   "rank": 1,
-   "rank_reason": "1st of 3 in Needs you. Cards sort by category (Unusual move is 2nd in the order), then newest first."
+   "rank": 2,
+   "rank_reason": "2nd of 4 in Needs you. Cards sort by category (Unusual move is 2nd in the order), then newest first."
   },
   {
    "id": "INFY:price_move:2026-12-08",
@@ -511,8 +529,8 @@
    "related": [
     "Unclassified"
    ],
-   "rank": 2,
-   "rank_reason": "2nd of 3 in Needs you. Cards sort by category (Unusual move is 2nd in the order), then newest first."
+   "rank": 3,
+   "rank_reason": "3rd of 4 in Needs you. Cards sort by category (Unusual move is 2nd in the order), then newest first."
   },
   {
    "id": "UPL:mna:106881396",
@@ -689,8 +707,8 @@
     "Results",
     "Earnings call"
    ],
-   "rank": 3,
-   "rank_reason": "3rd of 3 in Needs you. Cards sort by category (M&A is 4th in the order), then newest first."
+   "rank": 4,
+   "rank_reason": "4th of 4 in Needs you. Cards sort by category (M&A is 4th in the order), then newest first."
   },
   {
    "id": "UPL:results:106881410",
@@ -734,48 +752,44 @@
     "Earnings call"
    ],
    "rank": 1,
-   "rank_reason": "1st of 13 in Worth knowing. Cards sort by category (Results is 1st in the order), then newest first."
+   "rank_reason": "1st of 12 in Worth knowing. Cards sort by category (Results is 1st in the order), then newest first."
   },
   {
-   "id": "BAJAJFINSV:results:106879823",
-   "symbol": "BAJAJFINSV",
-   "company": "Bajaj Finserv Limited",
-   "category": "results",
-   "category_label": "Results",
+   "id": "ALKEM:management_change:106883670",
+   "symbol": "ALKEM",
+   "company": "Alkem Laboratories Limited",
+   "category": "management_change",
+   "category_label": "Management change",
    "tier": "worth_knowing",
-   "time": "2026-12-07T09:00:38+05:30",
-   "headline": "Investor Presentation",
+   "time": "2026-12-10T13:32:41+05:30",
+   "headline": "Appointment of Mr Rishi Vyas as Senior Management Personnel of the company w.e.f. December 10, 2026",
    "why": [
     {
-     "text": "Investor presentations usually accompany results.",
-     "evidence": "NSE subject \"Investor Presentation\""
+     "text": "A change below the top roles (director, KMP or senior management).",
+     "evidence": "NSE subject \"Appointment\""
     }
    ],
    "filings": [
     {
-     "id": "106879823",
-     "time": "2026-12-07T09:00:38+05:30",
-     "subject": "Investor Presentation",
-     "headline": "Investor Presentation",
-     "nse_summary": "Bajaj Finserv Limited has informed the Exchange about Investor Presentation",
-     "url": "https://nsearchives.nseindia.in/corporate/walimbelk_07122026090021_BFSinvestorpresentation2026.pdf",
-     "size": "6.09 MB",
-     "category": "results",
+     "id": "106883670",
+     "time": "2026-12-10T13:32:41+05:30",
+     "subject": "Appointment",
+     "headline": "Appointment of Mr Rishi Vyas as Senior Management Personnel of the company w.e.f. December 10, 2026",
+     "nse_summary": "Alkem Laboratories Limited has informed the Exchange regarding Appointment of Mr Rishi Vyas as Senior Management Personnel of the company w.e.f. December 10, 2026.",
+     "url": "https://nsearchives.nseindia.in/corporate/ALKEM_10122026133119_Reg30AppointmentofRishiVyassigned.pdf",
+     "size": "238.68 KB",
+     "category": "management_change",
      "tier": "worth_knowing",
-     "reason": "Investor presentations usually accompany results.",
-     "evidence": "NSE subject \"Investor Presentation\""
+     "reason": "A change below the top roles (director, KMP or senior management).",
+     "evidence": "NSE subject \"Appointment\""
     }
    ],
-   "results": {
-    "status": "pending",
-    "reason": "NSE has not published the structured (XBRL) copy of these results yet. The results PDF is linked below."
-   },
+   "profile": null,
    "related": [
-    "Earnings call",
     "Unclassified"
    ],
    "rank": 2,
-   "rank_reason": "2nd of 13 in Worth knowing. Cards sort by category (Results is 1st in the order), then newest first."
+   "rank_reason": "2nd of 12 in Worth knowing. Cards sort by category (Management change is 3rd in the order), then newest first."
   },
   {
    "id": "PETRONET:management_change:106881515",
@@ -808,44 +822,11 @@
     }
    ],
    "profile": null,
-   "related": [],
+   "related": [
+    "Unclassified"
+   ],
    "rank": 3,
-   "rank_reason": "3rd of 13 in Worth knowing. Cards sort by category (Management change is 3rd in the order), then newest first."
-  },
-  {
-   "id": "HDFCBANK:management_change:106880793",
-   "symbol": "HDFCBANK",
-   "company": "HDFC Bank Limited",
-   "category": "management_change",
-   "category_label": "Management change",
-   "tier": "worth_knowing",
-   "time": "2026-12-07T23:22:07+05:30",
-   "headline": "Change in Management",
-   "why": [
-    {
-     "text": "A change below the top roles (director, KMP or senior management).",
-     "evidence": "NSE subject \"Change in Management\""
-    }
-   ],
-   "filings": [
-    {
-     "id": "106880793",
-     "time": "2026-12-07T23:22:07+05:30",
-     "subject": "Change in Management",
-     "headline": "Change in Management",
-     "nse_summary": "HDFC Bank Limited has informed the Exchange about change in Management",
-     "url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_07122026232143_SE_Intimation-_Rakesh_Singh.pdf",
-     "size": "598.12 KB",
-     "category": "management_change",
-     "tier": "worth_knowing",
-     "reason": "A change below the top roles (director, KMP or senior management).",
-     "evidence": "NSE subject \"Change in Management\""
-    }
-   ],
-   "profile": null,
-   "related": [],
-   "rank": 4,
-   "rank_reason": "4th of 13 in Worth knowing. Cards sort by category (Management change is 3rd in the order), then newest first."
+   "rank_reason": "3rd of 12 in Worth knowing. Cards sort by category (Management change is 3rd in the order), then newest first."
   },
   {
    "id": "HAL:orders_business:106882599",
@@ -878,8 +859,8 @@
     }
    ],
    "related": [],
-   "rank": 5,
-   "rank_reason": "5th of 13 in Worth knowing. Cards sort by category (Orders & business update is 12th in the order), then newest first."
+   "rank": 4,
+   "rank_reason": "4th of 12 in Worth knowing. Cards sort by category (Orders & business update is 12th in the order), then newest first."
   },
   {
    "id": "UPL:orders_business:106881405",
@@ -918,8 +899,8 @@
     "Results",
     "Earnings call"
    ],
-   "rank": 6,
-   "rank_reason": "6th of 13 in Worth knowing. Cards sort by category (Orders & business update is 12th in the order), then newest first."
+   "rank": 5,
+   "rank_reason": "5th of 12 in Worth knowing. Cards sort by category (Orders & business update is 12th in the order), then newest first."
   },
   {
    "id": "UPL:board_decision:106881393",
@@ -958,8 +939,8 @@
     "Results",
     "Earnings call"
    ],
-   "rank": 7,
-   "rank_reason": "7th of 13 in Worth knowing. Cards sort by category (Board decision is 14th in the order), then newest first."
+   "rank": 6,
+   "rank_reason": "6th of 12 in Worth knowing. Cards sort by category (Board decision is 14th in the order), then newest first."
   },
   {
    "id": "UPL:earnings_call:106881788",
@@ -998,45 +979,44 @@
     "Orders & business update",
     "Results"
    ],
-   "rank": 8,
-   "rank_reason": "8th of 13 in Worth knowing. Cards sort by category (Earnings call is 19th in the order), then newest first."
+   "rank": 7,
+   "rank_reason": "7th of 12 in Worth knowing. Cards sort by category (Earnings call is 19th in the order), then newest first."
   },
   {
-   "id": "BAJAJFINSV:earnings_call:106880784",
-   "symbol": "BAJAJFINSV",
-   "company": "Bajaj Finserv Limited",
-   "category": "earnings_call",
-   "category_label": "Earnings call",
+   "id": "PETRONET:unclassified:106883663",
+   "symbol": "PETRONET",
+   "company": "Petronet LNG Limited",
+   "category": "unclassified",
+   "category_label": "Unclassified",
    "tier": "worth_knowing",
-   "time": "2026-12-07T23:06:17+05:30",
-   "headline": "Link of Recording",
+   "time": "2026-12-10T13:27:24+05:30",
+   "headline": "General Updates. Details of penalty paid against Notice for non-compliance with SEBI (LODR) Regulations, 2015",
    "why": [
     {
-     "text": "The call transcript or recording is out.",
-     "evidence": "NSE subject \"Analysts/Institutional Investor Meet/Con. Call Updates\"; summary mentions a transcript/recording"
+     "text": "No rule matched, so it is shown rather than hidden.",
+     "evidence": "NSE subject \"General Updates\""
     }
    ],
    "filings": [
     {
-     "id": "106880784",
-     "time": "2026-12-07T23:06:17+05:30",
-     "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
-     "headline": "Link of Recording",
-     "nse_summary": "Bajaj Finserv Limited has informed the Exchange about Link of Recording",
-     "url": "https://nsearchives.nseindia.in/corporate/walimbelk_07122026230603_BFSInvestorDayOutcome2026.pdf",
-     "size": "192.87 KB",
-     "category": "earnings_call",
+     "id": "106883663",
+     "time": "2026-12-10T13:27:24+05:30",
+     "subject": "General Updates",
+     "headline": "General Updates. Details of penalty paid against Notice for non-compliance with SEBI (LODR) Regulations, 2015",
+     "nse_summary": "Petronet LNG Limited has informed the Exchange about General Updates. Details of penalty paid against Notice for non-compliance with SEBI (LODR) Regulations, 2015.",
+     "url": "https://nsearchives.nseindia.in/corporate/PETRONET_10122026132717_replytoNSEandBSEforpaymentofpenaltysi.pdf",
+     "size": "312.91 KB",
+     "category": "unclassified",
      "tier": "worth_knowing",
-     "reason": "The call transcript or recording is out.",
-     "evidence": "NSE subject \"Analysts/Institutional Investor Meet/Con. Call Updates\"; summary mentions a transcript/recording"
+     "reason": "No rule matched, so it is shown rather than hidden.",
+     "evidence": "NSE subject \"General Updates\""
     }
    ],
    "related": [
-    "Results",
-    "Unclassified"
+    "Management change"
    ],
-   "rank": 9,
-   "rank_reason": "9th of 13 in Worth knowing. Cards sort by category (Earnings call is 19th in the order), then newest first."
+   "rank": 8,
+   "rank_reason": "8th of 12 in Worth knowing. Cards sort by category (Unclassified is 20th in the order), then newest first."
   },
   {
    "id": "BAJAJFINSV:unclassified:106882625",
@@ -1068,12 +1048,9 @@
      "evidence": "NSE subject \"Updates\""
     }
    ],
-   "related": [
-    "Results",
-    "Earnings call"
-   ],
-   "rank": 10,
-   "rank_reason": "10th of 13 in Worth knowing. Cards sort by category (Unclassified is 20th in the order), then newest first."
+   "related": [],
+   "rank": 9,
+   "rank_reason": "9th of 12 in Worth knowing. Cards sort by category (Unclassified is 20th in the order), then newest first."
   },
   {
    "id": "ALKEM:unclassified:106882547",
@@ -1122,9 +1099,11 @@
      "evidence": "NSE subject \"Updates\""
     }
    ],
-   "related": [],
-   "rank": 11,
-   "rank_reason": "11th of 13 in Worth knowing. Cards sort by category (Unclassified is 20th in the order), then newest first."
+   "related": [
+    "Management change"
+   ],
+   "rank": 10,
+   "rank_reason": "10th of 12 in Worth knowing. Cards sort by category (Unclassified is 20th in the order), then newest first."
   },
   {
    "id": "INFY:unclassified:106881440",
@@ -1159,8 +1138,8 @@
    "related": [
     "Unusual move"
    ],
-   "rank": 12,
-   "rank_reason": "12th of 13 in Worth knowing. Cards sort by category (Unclassified is 20th in the order), then newest first."
+   "rank": 11,
+   "rank_reason": "11th of 12 in Worth knowing. Cards sort by category (Unclassified is 20th in the order), then newest first."
   },
   {
    "id": "UPL:unclassified:106881403",
@@ -1199,75 +1178,61 @@
     "Results",
     "Earnings call"
    ],
-   "rank": 13,
-   "rank_reason": "13th of 13 in Worth knowing. Cards sort by category (Unclassified is 20th in the order), then newest first."
+   "rank": 12,
+   "rank_reason": "12th of 12 in Worth knowing. Cards sort by category (Unclassified is 20th in the order), then newest first."
   }
  ],
  "routine": {
-  "count": 9,
+  "count": 6,
   "groups": [
    {
-    "label": "Investor meetings",
-    "reason": "Schedules of analyst and investor meetings.",
+    "label": "Routine paperwork",
+    "reason": "Routine compliance paperwork.",
     "items": [
      {
-      "id": "106882384",
-      "time": "2026-12-09T11:36:26+05:30",
-      "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
-      "headline": "Analyst/Institutional Investor Meet Outcome",
-      "nse_summary": "Dixon Technologies (India) Limited has informed the Exchange about Analyst/Institutional Investor Meet Outcome",
-      "url": "https://nsearchives.nseindia.in/corporate/DIXON_09122026113454_InvestorMeetOutcome09122026.pdf",
-      "size": "620.02 KB",
-      "category": "investor_meetings",
+      "id": "106883870",
+      "time": "2026-12-10T17:17:39+05:30",
+      "subject": "Copy of Newspaper Publication",
+      "headline": "Copy of Newspaper Publication",
+      "nse_summary": "State Bank Of India has informed the Exchange about Copy of Newspaper Publication",
+      "url": "https://nsearchives.nseindia.in/corporate/SBIN_10122026171716_NewsPaper10122026.pdf",
+      "size": "14.57 MB",
+      "category": "routine_paperwork",
       "tier": "routine",
-      "reason": "Schedules of analyst and investor meetings.",
-      "evidence": "NSE subject \"Analysts/Institutional Investor Meet/Con. Call Updates\"",
-      "symbol": "DIXON"
-     },
-     {
-      "id": "106880618",
-      "time": "2026-12-07T19:17:14+05:30",
-      "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
-      "headline": "Interaction with Institutional Investors hosted by Motilal Oswal",
-      "nse_summary": "SBIN: State Bank of India has informed the Exchange about Interaction with Institutional Investors hosted by Motilal Oswal.",
-      "url": "https://nsearchives.nseindia.in/corporate/SBIN_07122026191644_MeetOutcome07122026.pdf",
-      "size": "289.02 KB",
-      "category": "investor_meetings",
-      "tier": "routine",
-      "reason": "Schedules of analyst and investor meetings.",
-      "evidence": "NSE subject \"Analysts/Institutional Investor Meet/Con. Call Updates\"",
+      "reason": "Routine compliance paperwork.",
+      "evidence": "NSE subject \"Copy of Newspaper Publication\"",
       "symbol": "SBIN"
      },
      {
-      "id": "106880590",
-      "time": "2026-12-07T19:01:19+05:30",
-      "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
-      "headline": "Analyst/Institutional Investor Meet Outcome",
-      "nse_summary": "Dixon Technologies (India) Limited has informed the Exchange about Analyst/Institutional Investor Meet Outcome",
-      "url": "https://nsearchives.nseindia.in/corporate/DIXON_07122026190050_InvestorMeetOutcome07122026.pdf",
-      "size": "618.99 KB",
-      "category": "investor_meetings",
+      "id": "106883531",
+      "time": "2026-12-10T12:10:10+05:30",
+      "subject": "Copy of Newspaper Publication",
+      "headline": "Copy of Newspaper Publication",
+      "nse_summary": "HDFC Bank Limited has informed the Exchange about Copy of Newspaper Publication",
+      "url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_10122026120952_SE_Intimation-_PB_advertisement.pdf",
+      "size": "4.14 MB",
+      "category": "routine_paperwork",
       "tier": "routine",
-      "reason": "Schedules of analyst and investor meetings.",
-      "evidence": "NSE subject \"Analysts/Institutional Investor Meet/Con. Call Updates\"",
-      "symbol": "DIXON"
+      "reason": "Routine compliance paperwork.",
+      "evidence": "NSE subject \"Copy of Newspaper Publication\"",
+      "symbol": "HDFCBANK"
      },
      {
-      "id": "106880313",
-      "time": "2026-12-07T16:08:37+05:30",
-      "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
-      "headline": "Intimation of schedule of Analyst / Institutional Investors Meeting",
-      "nse_summary": "Trent Limited has informed the Exchange about Intimation of schedule of Analyst / Institutional Investors Meeting",
-      "url": "https://nsearchives.nseindia.in/corporate/TRENT_07122026155938_InvestorAnalystMeeting7122026.pdf",
-      "size": "3.20 MB",
-      "category": "investor_meetings",
+      "id": "106881702",
+      "time": "2026-12-08T17:59:01+05:30",
+      "subject": "Copy of Newspaper Publication",
+      "headline": "Notice to the Shareholders intimating proposed transfer of Equity Shares of the Company to the Investor Education and Protection Fund Account",
+      "nse_summary": "KEC International Limited has informed the Exchange about Notice to the Shareholders intimating proposed transfer of Equity Shares of the Company to the Investor Education and Protection Fund Account",
+      "url": "https://nsearchives.nseindia.in/corporate/KEC_08122026175838_SEIntimationNewspaper.pdf",
+      "size": "1.54 MB",
+      "category": "routine_paperwork",
       "tier": "routine",
-      "reason": "Schedules of analyst and investor meetings.",
-      "evidence": "NSE subject \"Analysts/Institutional Investor Meet/Con. Call Updates\"",
-      "symbol": "TRENT"
+      "reason": "Routine compliance paperwork.",
+      "evidence": "NSE subject \"Copy of Newspaper Publication\"",
+      "symbol": "KEC"
      }
     ],
-    "count": 4
+    "count": 3
    },
    {
     "label": "Shareholder meeting",
@@ -1300,55 +1265,27 @@
       "reason": "AGM/EGM and postal-ballot notices and results.",
       "evidence": "NSE subject \"Copy of Newspaper Publication\"",
       "symbol": "DIXON"
-     },
-     {
-      "id": "106880758",
-      "time": "2026-12-07T22:24:36+05:30",
-      "subject": "Shareholders meeting",
-      "headline": "Notice of Postal Ballot",
-      "nse_summary": "Dixon Technologies (India) Limited has informed the Exchange regarding Notice of Postal Ballot",
-      "url": "https://nsearchives.nseindia.in/corporate/DIXON_07122026222328_Initmation_of_Postal_Ballot.pdf",
-      "size": "1.08 MB",
-      "category": "agm_egm",
-      "tier": "routine",
-      "reason": "AGM/EGM and postal-ballot notices and results.",
-      "evidence": "NSE subject \"Shareholders meeting\"",
-      "symbol": "DIXON"
-     },
-     {
-      "id": "106880256",
-      "time": "2026-12-07T15:02:35+05:30",
-      "subject": "Shareholders meeting",
-      "headline": "Please find enclosed herewith the voting results of Postal Ballot and a copy of the Scrutinizer s report thereon",
-      "nse_summary": "Please find enclosed herewith the voting results of Postal Ballot and a copy of the Scrutinizer s report thereon.",
-      "url": "https://nsearchives.nseindia.in/corporate/KEC_07122026150159_SEIntimation_PostalBallot.pdf",
-      "size": "2.07 MB",
-      "category": "agm_egm",
-      "tier": "routine",
-      "reason": "AGM/EGM and postal-ballot notices and results.",
-      "evidence": "NSE subject \"Shareholders meeting\"",
-      "symbol": "KEC"
      }
     ],
-    "count": 4
+    "count": 2
    },
    {
-    "label": "Routine paperwork",
-    "reason": "Routine compliance paperwork.",
+    "label": "Investor meetings",
+    "reason": "Schedules of analyst and investor meetings.",
     "items": [
      {
-      "id": "106881702",
-      "time": "2026-12-08T17:59:01+05:30",
-      "subject": "Copy of Newspaper Publication",
-      "headline": "Notice to the Shareholders intimating proposed transfer of Equity Shares of the Company to the Investor Education and Protection Fund Account",
-      "nse_summary": "KEC International Limited has informed the Exchange about Notice to the Shareholders intimating proposed transfer of Equity Shares of the Company to the Investor Education and Protection Fund Account",
-      "url": "https://nsearchives.nseindia.in/corporate/KEC_08122026175838_SEIntimationNewspaper.pdf",
-      "size": "1.54 MB",
-      "category": "routine_paperwork",
+      "id": "106882384",
+      "time": "2026-12-09T11:36:26+05:30",
+      "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
+      "headline": "Analyst/Institutional Investor Meet Outcome",
+      "nse_summary": "Dixon Technologies (India) Limited has informed the Exchange about Analyst/Institutional Investor Meet Outcome",
+      "url": "https://nsearchives.nseindia.in/corporate/DIXON_09122026113454_InvestorMeetOutcome09122026.pdf",
+      "size": "620.02 KB",
+      "category": "investor_meetings",
       "tier": "routine",
-      "reason": "Routine compliance paperwork.",
-      "evidence": "NSE subject \"Copy of Newspaper Publication\"",
-      "symbol": "KEC"
+      "reason": "Schedules of analyst and investor meetings.",
+      "evidence": "NSE subject \"Analysts/Institutional Investor Meet/Con. Call Updates\"",
+      "symbol": "DIXON"
      }
     ],
     "count": 1
@@ -1358,11 +1295,6 @@
  "price_check": {
   "sessions": [
    {
-    "day": "2026-12-07",
-    "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261207_F_0000.csv.zip",
-    "stocks": 18
-   },
-   {
     "day": "2026-12-08",
     "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261208_F_0000.csv.zip",
     "stocks": 18
@@ -1370,6 +1302,11 @@
    {
     "day": "2026-12-09",
     "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261209_F_0000.csv.zip",
+    "stocks": 18
+   },
+   {
+    "day": "2026-12-10",
+    "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261210_F_0000.csv.zip",
     "stocks": 18
    }
   ],
