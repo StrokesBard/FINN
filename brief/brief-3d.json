@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-22T02:43:18.342992+05:30",
+ "generated_at": "2026-12-23T01:01:26.491621+05:30",
  "window": {
   "key": "3d",
   "label": "Last 3 days",
-  "start": "2026-12-19T02:43:18.342992+05:30",
-  "end": "2026-12-22T02:43:18.342992+05:30"
+  "start": "2026-12-20T01:01:26.491621+05:30",
+  "end": "2026-12-23T01:01:26.491621+05:30"
  },
  "windows": [
   {
@@ -105,10 +105,10 @@
  },
  "counts": {
   "needs_you": 2,
-  "worth_knowing": 3,
-  "routine_filings": 1,
-  "filings": 5,
-  "companies": 3
+  "worth_knowing": 2,
+  "routine_filings": 3,
+  "filings": 6,
+  "companies": 5
  },
  "cards": [
   {
@@ -283,13 +283,13 @@
    "rank_reason": "2nd of 2 in Needs you. Cards sort by category (Litigation / regulatory is 5th in the order), then newest first."
   },
   {
-   "id": "SBIN:credit_rating:106891816",
-   "symbol": "SBIN",
-   "company": "State Bank of India",
+   "id": "RELIANCE:credit_rating:106894453",
+   "symbol": "RELIANCE",
+   "company": "Reliance Industries Limited",
    "category": "credit_rating",
    "category_label": "Credit rating",
    "tier": "worth_knowing",
-   "time": "2026-12-19T14:56:07+05:30",
+   "time": "2026-12-22T21:35:01+05:30",
    "headline": "Credit Rating",
    "why": [
     {
@@ -299,13 +299,13 @@
    ],
    "filings": [
     {
-     "id": "106891816",
-     "time": "2026-12-19T14:56:07+05:30",
+     "id": "106894453",
+     "time": "2026-12-22T21:35:01+05:30",
      "subject": "Credit Rating",
      "headline": "Credit Rating",
-     "nse_summary": "State Bank Of India has informed the Exchange about Credit Rating",
-     "url": "https://nsearchives.nseindia.in/corporate/SBIN1_19122026145548_NSE_BSE_RATINGS_18122026_dsc.pdf",
-     "size": "1.22 MB",
+     "nse_summary": "Reliance Industries Limited has informed the Exchange about Credit Rating",
+     "url": "https://nsearchives.nseindia.in/corporate/Bparekh_22122026213401_RIL_SELetter_22122026.pdf",
+     "size": "279.11 KB",
      "category": "credit_rating",
      "tier": "worth_knowing",
      "reason": "A rating action without a downgrade.",
@@ -314,43 +314,7 @@
    ],
    "related": [],
    "rank": 1,
-   "rank_reason": "1st of 3 in Worth knowing. Cards sort by category (Credit rating is 9th in the order), then newest first."
-  },
-  {
-   "id": "IRCTC:orders_business:106891810",
-   "symbol": "IRCTC",
-   "company": "Indian Railway Catering And Tourism Corporation Limited",
-   "category": "orders_business",
-   "category_label": "Orders & business update",
-   "tier": "worth_knowing",
-   "time": "2026-12-19T14:51:05+05:30",
-   "headline": "A press release dated December 18, 2026, titled \"IRCTC Partners with Quality Council of India (QCI) for Pan-India Digital, Third-Party Customer Satisfaction Survey Across Its Catering and Hospitality Network.\"",
-   "why": [
-    {
-     "text": "Business news from the company: orders, launches, tie-ups.",
-     "evidence": "NSE subject \"Press Release\""
-    }
-   ],
-   "filings": [
-    {
-     "id": "106891810",
-     "time": "2026-12-19T14:51:05+05:30",
-     "subject": "Press Release",
-     "headline": "A press release dated December 18, 2026, titled \"IRCTC Partners with Quality Council of India (QCI) for Pan-India Digital, Third-Party Customer Satisfaction Survey Across Its Catering and Hospitality Network.\"",
-     "nse_summary": "Indian Railway Catering And Tourism Corporation Limited has informed the Exchange regarding a press release dated December 18, 2026, titled \"IRCTC Partners with Quality Council of India (QCI) for Pan-India Digital, Third-Party Customer Satisfaction Survey Across Its Catering and Hospitality Network.\".",
-     "url": "https://nsearchives.nseindia.in/corporate/IRCTC_19122026145011_STXpressrelease19122026.pdf",
-     "size": "951.86 KB",
-     "category": "orders_business",
-     "tier": "worth_knowing",
-     "reason": "Business news from the company: orders, launches, tie-ups.",
-     "evidence": "NSE subject \"Press Release\""
-    }
-   ],
-   "related": [
-    "Dividend"
-   ],
-   "rank": 2,
-   "rank_reason": "2nd of 3 in Worth knowing. Cards sort by category (Orders & business update is 12th in the order), then newest first."
+   "rank_reason": "1st of 2 in Worth knowing. Cards sort by category (Credit rating is 9th in the order), then newest first."
   },
   {
    "id": "IRCTC:dividend:106892958",
@@ -382,20 +346,46 @@
      "evidence": "NSE subject \"Record Date\""
     }
    ],
-   "related": [
-    "Orders & business update"
-   ],
-   "rank": 3,
-   "rank_reason": "3rd of 3 in Worth knowing. Cards sort by category (Dividend is 16th in the order), then newest first."
+   "related": [],
+   "rank": 2,
+   "rank_reason": "2nd of 2 in Worth knowing. Cards sort by category (Dividend is 16th in the order), then newest first."
   }
  ],
  "routine": {
-  "count": 1,
+  "count": 3,
   "groups": [
    {
     "label": "Routine paperwork",
     "reason": "Routine compliance paperwork.",
     "items": [
+     {
+      "id": "106893639",
+      "time": "2026-12-22T12:32:35+05:30",
+      "subject": "Trading Window",
+      "headline": "The Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+      "nse_summary": "Global Health Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+      "url": "https://nsearchives.nseindia.in/corporate/MEDANTA21_22122026123136_GHLTRADINGWINDOWCLOSUREDECEMBER2026SIGNED.pdf",
+      "size": "440.33 KB",
+      "category": "routine_paperwork",
+      "tier": "routine",
+      "reason": "Routine compliance paperwork.",
+      "evidence": "NSE subject \"Trading Window\"",
+      "symbol": "MEDANTA"
+     },
+     {
+      "id": "106893408",
+      "time": "2026-12-22T10:36:04+05:30",
+      "subject": "Trading Window",
+      "headline": "The Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+      "nse_summary": "National Aluminium Company Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+      "url": "https://nsearchives.nseindia.in/corporate/bharatsahu_22122026103523_Trading_window.pdf",
+      "size": "278.32 KB",
+      "category": "routine_paperwork",
+      "tier": "routine",
+      "reason": "Routine compliance paperwork.",
+      "evidence": "NSE subject \"Trading Window\"",
+      "symbol": "NATIONALUM"
+     },
      {
       "id": "106892964",
       "time": "2026-12-21T19:11:23+05:30",
@@ -411,7 +401,7 @@
       "symbol": "IRCTC"
      }
     ],
-    "count": 1
+    "count": 3
    }
   ]
  },
@@ -420,6 +410,11 @@
    {
     "day": "2026-12-21",
     "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261221_F_0000.csv.zip",
+    "stocks": 18
+   },
+   {
+    "day": "2026-12-22",
+    "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261222_F_0000.csv.zip",
     "stocks": 18
    }
   ],
