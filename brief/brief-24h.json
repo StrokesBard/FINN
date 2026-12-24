@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-24T00:42:50.433395+05:30",
+ "generated_at": "2026-12-25T00:32:41.396939+05:30",
  "window": {
   "key": "24h",
   "label": "Last 24 hours",
-  "start": "2026-12-23T00:42:50.433395+05:30",
-  "end": "2026-12-24T00:42:50.433395+05:30"
+  "start": "2026-12-24T00:32:41.396939+05:30",
+  "end": "2026-12-25T00:32:41.396939+05:30"
  },
  "windows": [
   {
@@ -106,20 +106,20 @@
  "counts": {
   "needs_you": 0,
   "worth_knowing": 3,
-  "routine_filings": 1,
-  "filings": 4,
+  "routine_filings": 2,
+  "filings": 5,
   "companies": 4
  },
  "cards": [
   {
-   "id": "CDSL:orders_business:106895146",
-   "symbol": "CDSL",
-   "company": "Central Depository Services (India) Limited",
+   "id": "SBIN:orders_business:106897394",
+   "symbol": "SBIN",
+   "company": "State Bank of India",
    "category": "orders_business",
    "category_label": "Orders & business update",
    "tier": "worth_knowing",
-   "time": "2026-12-23T13:26:07+05:30",
-   "headline": "A press release dated December 23, 2026, titled \"CDSL becomes Asia's first listed depository to register more than 20 Crore Demat Accounts.\"",
+   "time": "2026-12-24T17:00:24+05:30",
+   "headline": "A press release dated December 24, 2026, titled \"Press release regarding issuance of Long term bonds by the Bank\"",
    "why": [
     {
      "text": "Business news from the company: orders, launches, tie-ups.",
@@ -128,13 +128,13 @@
    ],
    "filings": [
     {
-     "id": "106895146",
-     "time": "2026-12-23T13:26:07+05:30",
+     "id": "106897394",
+     "time": "2026-12-24T17:00:24+05:30",
      "subject": "Press Release",
-     "headline": "A press release dated December 23, 2026, titled \"CDSL becomes Asia's first listed depository to register more than 20 Crore Demat Accounts.\"",
-     "nse_summary": "CDSL has informed the Exchange regarding a press release dated December 23, 2026, titled \"CDSL becomes Asia's first listed depository to register more than 20 Crore Demat Accounts.\"",
-     "url": "https://nsearchives.nseindia.in/corporate/CDSL_23122026132404_PressRelease20crDematAccountssd.pdf",
-     "size": "3.30 MB",
+     "headline": "A press release dated December 24, 2026, titled \"Press release regarding issuance of Long term bonds by the Bank\"",
+     "nse_summary": "State Bank Of India has informed the Exchange regarding a press release dated December 24, 2026, titled \"Press release regarding issuance of Long term bonds by the Bank\".",
+     "url": "https://nsearchives.nseindia.in/corporate/SBIN1_24122026170010_BSE_NSE_Press_Release_LTB_24122026_dsc.pdf",
+     "size": "233.42 KB",
      "category": "orders_business",
      "tier": "worth_knowing",
      "reason": "Business news from the company: orders, launches, tie-ups.",
@@ -146,48 +146,48 @@
    "rank_reason": "1st of 3 in Worth knowing. Cards sort by category (Orders & business update is 12th in the order), then newest first."
   },
   {
-   "id": "RELIANCE:unclassified:106895948",
-   "symbol": "RELIANCE",
-   "company": "Reliance Industries Limited",
-   "category": "unclassified",
-   "category_label": "Unclassified",
+   "id": "CDSL:orders_business:106896567",
+   "symbol": "CDSL",
+   "company": "Central Depository Services (India) Limited",
+   "category": "orders_business",
+   "category_label": "Orders & business update",
    "tier": "worth_knowing",
-   "time": "2026-12-23T20:40:47+05:30",
-   "headline": "Pursuant to the inter-se transfer of 78,55,68,919 shares amongst the promoters, Network18 Media & Investments Limited has become a direct subsidiary of the Company",
+   "time": "2026-12-24T11:59:41+05:30",
+   "headline": "A press release dated December 24, 2026, titled \"CDSL Launches Extended eCAS, adding Bank Deposit Data to Investors' Consolidated Statement.\"",
    "why": [
     {
-     "text": "No rule matched, so it is shown rather than hidden.",
-     "evidence": "NSE subject \"General Updates\""
+     "text": "Business news from the company: orders, launches, tie-ups.",
+     "evidence": "NSE subject \"Press Release\""
     }
    ],
    "filings": [
     {
-     "id": "106895948",
-     "time": "2026-12-23T20:40:47+05:30",
-     "subject": "General Updates",
-     "headline": "Pursuant to the inter-se transfer of 78,55,68,919 shares amongst the promoters, Network18 Media & Investments Limited has become a direct subsidiary of the Company",
-     "nse_summary": "Pursuant to the inter-se transfer of 78,55,68,919 shares amongst the promoters, Network18 Media & Investments Limited has become a direct subsidiary of the Company.",
-     "url": "https://nsearchives.nseindia.in/corporate/kavinavora_23122026203937_SE_23122026.pdf",
-     "size": "120.28 KB",
-     "category": "unclassified",
+     "id": "106896567",
+     "time": "2026-12-24T11:59:41+05:30",
+     "subject": "Press Release",
+     "headline": "A press release dated December 24, 2026, titled \"CDSL Launches Extended eCAS, adding Bank Deposit Data to Investors' Consolidated Statement.\"",
+     "nse_summary": "CDSL has informed the Exchange regarding a press release dated December 24, 2026, titled \"CDSL Launches Extended eCAS, adding Bank Deposit Data to Investors' Consolidated Statement.\".",
+     "url": "https://nsearchives.nseindia.in/corporate/CDSL_24122026115753_NSEIntimationfinalsd.pdf",
+     "size": "400.39 KB",
+     "category": "orders_business",
      "tier": "worth_knowing",
-     "reason": "No rule matched, so it is shown rather than hidden.",
-     "evidence": "NSE subject \"General Updates\""
+     "reason": "Business news from the company: orders, launches, tie-ups.",
+     "evidence": "NSE subject \"Press Release\""
     }
    ],
    "related": [],
    "rank": 2,
-   "rank_reason": "2nd of 3 in Worth knowing. Cards sort by category (Unclassified is 20th in the order), then newest first."
+   "rank_reason": "2nd of 3 in Worth knowing. Cards sort by category (Orders & business update is 12th in the order), then newest first."
   },
   {
-   "id": "INFY:unclassified:106894777",
+   "id": "INFY:unclassified:106897876",
    "symbol": "INFY",
    "company": "Infosys Limited",
    "category": "unclassified",
    "category_label": "Unclassified",
    "tier": "worth_knowing",
-   "time": "2026-12-23T10:09:10+05:30",
-   "headline": "General Updates",
+   "time": "2026-12-24T20:59:19+05:30",
+   "headline": "Stepdown majority owned subsidiary Stater Belgium N.V./S.A. has entered into a joint venture agreement with HypoPass CV",
    "why": [
     {
      "text": "No rule matched, so it is shown rather than hidden.",
@@ -196,13 +196,13 @@
    ],
    "filings": [
     {
-     "id": "106894777",
-     "time": "2026-12-23T10:09:10+05:30",
+     "id": "106897876",
+     "time": "2026-12-24T20:59:19+05:30",
      "subject": "General Updates",
-     "headline": "General Updates",
-     "nse_summary": "Infosys Limited has informed the Exchange about General Updates",
-     "url": "https://nsearchives.nseindia.in/corporate/Infosys_23122026100625_Reg30Disclosure_Optimum_V4.pdf",
-     "size": "3.16 MB",
+     "headline": "Stepdown majority owned subsidiary Stater Belgium N.V./S.A. has entered into a joint venture agreement with HypoPass CV",
+     "nse_summary": "Infosys Limited has informed the Exchange about stepdown majority owned subsidiary Stater Belgium N.V./S.A. has entered into a joint venture agreement with HypoPass CV.",
+     "url": "https://nsearchives.nseindia.in/corporate/Infosys_24122026205900_SE_Intimation_24122026_Hypopass.pdf",
+     "size": "3.17 MB",
      "category": "unclassified",
      "tier": "worth_knowing",
      "reason": "No rule matched, so it is shown rather than hidden.",
@@ -215,36 +215,50 @@
   }
  ],
  "routine": {
-  "count": 1,
+  "count": 2,
   "groups": [
    {
     "label": "Routine paperwork",
     "reason": "Routine compliance paperwork.",
     "items": [
      {
-      "id": "106895300",
-      "time": "2026-12-23T15:28:39+05:30",
-      "subject": "Trading Window",
-      "headline": "The Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
-      "nse_summary": "Alkem Laboratories Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
-      "url": "https://nsearchives.nseindia.in/corporate/ALKEM_23122026152822_IntimationforClosureofTradingWindowDec26.pdf",
-      "size": "290.92 KB",
+      "id": "106897273",
+      "time": "2026-12-24T16:14:39+05:30",
+      "subject": "Change in Auditors",
+      "headline": "Change in Auditors of the company",
+      "nse_summary": "State Bank Of India has informed the Exchange regarding Change in Auditors of the company.",
+      "url": "https://nsearchives.nseindia.in/corporate/SBIN_24122026161342_BSE_NSE_SCA_24122026.pdf",
+      "size": "274.75 KB",
       "category": "routine_paperwork",
       "tier": "routine",
       "reason": "Routine compliance paperwork.",
-      "evidence": "NSE subject \"Trading Window\"",
-      "symbol": "ALKEM"
+      "evidence": "NSE subject \"Change in Auditors\"",
+      "symbol": "SBIN"
+     },
+     {
+      "id": "106896747",
+      "time": "2026-12-24T12:43:55+05:30",
+      "subject": "ESOP/ESOS/ESPS",
+      "headline": "Allotment of 242242 Shares",
+      "nse_summary": "HDFC Bank Limited has informed the Exchange regarding Allotment of 242242 Shares.",
+      "url": "https://nsearchives.nseindia.in/corporate/HDFCBANK_24122026124024_SELetterESOP24122026.pdf",
+      "size": "283.60 KB",
+      "category": "routine_paperwork",
+      "tier": "routine",
+      "reason": "Routine compliance paperwork.",
+      "evidence": "NSE subject \"ESOP/ESOS/ESPS\"",
+      "symbol": "HDFCBANK"
      }
     ],
-    "count": 1
+    "count": 2
    }
   ]
  },
  "price_check": {
   "sessions": [
    {
-    "day": "2026-12-23",
-    "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261223_F_0000.csv.zip",
+    "day": "2026-12-24",
+    "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261224_F_0000.csv.zip",
     "stocks": 18
    }
   ],
@@ -311,7 +325,7 @@
    }
   ],
   "cards_with_extracts": 0,
-  "filings_waiting": 1,
+  "filings_waiting": 0,
   "claims_shown": 0,
   "claims_discarded": 0,
   "spend": {

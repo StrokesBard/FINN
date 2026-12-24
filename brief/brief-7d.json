@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-24T00:42:50.433395+05:30",
+ "generated_at": "2026-12-25T00:32:41.396939+05:30",
  "window": {
   "key": "7d",
   "label": "Last 7 days",
-  "start": "2026-12-17T00:42:50.433395+05:30",
-  "end": "2026-12-24T00:42:50.433395+05:30"
+  "start": "2026-12-18T00:32:41.396939+05:30",
+  "end": "2026-12-25T00:32:41.396939+05:30"
  },
  "windows": [
   {
@@ -106,9 +106,9 @@
  "counts": {
   "needs_you": 7,
   "worth_knowing": 10,
-  "routine_filings": 11,
-  "filings": 24,
-  "companies": 15
+  "routine_filings": 6,
+  "filings": 20,
+  "companies": 11
  },
  "cards": [
   {
@@ -829,8 +829,8 @@
     }
    ],
    "related": [
-    "Unclassified",
-    "Credit rating"
+    "Credit rating",
+    "Unclassified"
    ],
    "rank": 6,
    "rank_reason": "6th of 7 in Needs you. Cards sort by category (M&A is 4th in the order), then newest first."
@@ -865,9 +865,7 @@
      "evidence": "NSE subject \"Action(s) taken or orders passed\""
     }
    ],
-   "related": [
-    "Orders & business update"
-   ],
+   "related": [],
    "rank": 7,
    "rank_reason": "7th of 7 in Needs you. Cards sort by category (Litigation / regulatory is 5th in the order), then newest first."
   },
@@ -902,8 +900,8 @@
     }
    ],
    "related": [
-    "Unclassified",
-    "M&A"
+    "M&A",
+    "Unclassified"
    ],
    "rank": 1,
    "rank_reason": "1st of 10 in Worth knowing. Cards sort by category (Credit rating is 9th in the order), then newest first."
@@ -938,7 +936,9 @@
      "evidence": "NSE subject \"Credit Rating\""
     }
    ],
-   "related": [],
+   "related": [
+    "Orders & business update"
+   ],
    "rank": 2,
    "rank_reason": "2nd of 10 in Worth knowing. Cards sort by category (Credit rating is 9th in the order), then newest first."
   },
@@ -979,6 +979,42 @@
    "rank_reason": "3rd of 10 in Worth knowing. Cards sort by category (Credit rating is 9th in the order), then newest first."
   },
   {
+   "id": "SBIN:orders_business:106897394",
+   "symbol": "SBIN",
+   "company": "State Bank of India",
+   "category": "orders_business",
+   "category_label": "Orders & business update",
+   "tier": "worth_knowing",
+   "time": "2026-12-24T17:00:24+05:30",
+   "headline": "A press release dated December 24, 2026, titled \"Press release regarding issuance of Long term bonds by the Bank\"",
+   "why": [
+    {
+     "text": "Business news from the company: orders, launches, tie-ups.",
+     "evidence": "NSE subject \"Press Release\""
+    }
+   ],
+   "filings": [
+    {
+     "id": "106897394",
+     "time": "2026-12-24T17:00:24+05:30",
+     "subject": "Press Release",
+     "headline": "A press release dated December 24, 2026, titled \"Press release regarding issuance of Long term bonds by the Bank\"",
+     "nse_summary": "State Bank Of India has informed the Exchange regarding a press release dated December 24, 2026, titled \"Press release regarding issuance of Long term bonds by the Bank\".",
+     "url": "https://nsearchives.nseindia.in/corporate/SBIN1_24122026170010_BSE_NSE_Press_Release_LTB_24122026_dsc.pdf",
+     "size": "233.42 KB",
+     "category": "orders_business",
+     "tier": "worth_knowing",
+     "reason": "Business news from the company: orders, launches, tie-ups.",
+     "evidence": "NSE subject \"Press Release\""
+    }
+   ],
+   "related": [
+    "Credit rating"
+   ],
+   "rank": 4,
+   "rank_reason": "4th of 10 in Worth knowing. Cards sort by category (Orders & business update is 12th in the order), then newest first."
+  },
+  {
    "id": "CDSL:orders_business:106895146",
    "symbol": "CDSL",
    "company": "Central Depository Services (India) Limited",
@@ -991,9 +1027,26 @@
     {
      "text": "Business news from the company: orders, launches, tie-ups.",
      "evidence": "NSE subject \"Press Release\""
+    },
+    {
+     "text": "2 filings from CDSL about orders & business update in this window are grouped into one card.",
+     "evidence": null
     }
    ],
    "filings": [
+    {
+     "id": "106896567",
+     "time": "2026-12-24T11:59:41+05:30",
+     "subject": "Press Release",
+     "headline": "A press release dated December 24, 2026, titled \"CDSL Launches Extended eCAS, adding Bank Deposit Data to Investors' Consolidated Statement.\"",
+     "nse_summary": "CDSL has informed the Exchange regarding a press release dated December 24, 2026, titled \"CDSL Launches Extended eCAS, adding Bank Deposit Data to Investors' Consolidated Statement.\".",
+     "url": "https://nsearchives.nseindia.in/corporate/CDSL_24122026115753_NSEIntimationfinalsd.pdf",
+     "size": "400.39 KB",
+     "category": "orders_business",
+     "tier": "worth_knowing",
+     "reason": "Business news from the company: orders, launches, tie-ups.",
+     "evidence": "NSE subject \"Press Release\""
+    },
     {
      "id": "106895146",
      "time": "2026-12-23T13:26:07+05:30",
@@ -1009,8 +1062,8 @@
     }
    ],
    "related": [],
-   "rank": 4,
-   "rank_reason": "4th of 10 in Worth knowing. Cards sort by category (Orders & business update is 12th in the order), then newest first."
+   "rank": 5,
+   "rank_reason": "5th of 10 in Worth knowing. Cards sort by category (Orders & business update is 12th in the order), then newest first."
   },
   {
    "id": "IRCTC:orders_business:106891810",
@@ -1045,42 +1098,6 @@
    "related": [
     "Unclassified",
     "Dividend"
-   ],
-   "rank": 5,
-   "rank_reason": "5th of 10 in Worth knowing. Cards sort by category (Orders & business update is 12th in the order), then newest first."
-  },
-  {
-   "id": "KEC:orders_business:106890222",
-   "symbol": "KEC",
-   "company": "KEC International Limited",
-   "category": "orders_business",
-   "category_label": "Orders & business update",
-   "tier": "worth_knowing",
-   "time": "2026-12-17T21:34:26+05:30",
-   "headline": "KEC International wins New Orders of Rs. 2,135 crores",
-   "why": [
-    {
-     "text": "Business news from the company: orders, launches, tie-ups.",
-     "evidence": "NSE subject \"Bagging/Receiving of orders/contracts\""
-    }
-   ],
-   "filings": [
-    {
-     "id": "106890222",
-     "time": "2026-12-17T21:34:26+05:30",
-     "subject": "Bagging/Receiving of orders/contracts",
-     "headline": "KEC International wins New Orders of Rs. 2,135 crores",
-     "nse_summary": "KEC International wins New Orders of Rs. 2,135 crores",
-     "url": "https://nsearchives.nseindia.in/corporate/KEC_17122026213401_PressRelease.pdf",
-     "size": "471.44 KB",
-     "category": "orders_business",
-     "tier": "worth_knowing",
-     "reason": "Business news from the company: orders, launches, tie-ups.",
-     "evidence": "NSE subject \"Bagging/Receiving of orders/contracts\""
-    }
-   ],
-   "related": [
-    "Litigation / regulatory"
    ],
    "rank": 6,
    "rank_reason": "6th of 10 in Worth knowing. Cards sort by category (Orders & business update is 12th in the order), then newest first."
@@ -1123,6 +1140,43 @@
    "rank_reason": "7th of 10 in Worth knowing. Cards sort by category (Dividend is 16th in the order), then newest first."
   },
   {
+   "id": "RELIANCE:unclassified:106895948",
+   "symbol": "RELIANCE",
+   "company": "Reliance Industries Limited",
+   "category": "unclassified",
+   "category_label": "Unclassified",
+   "tier": "worth_knowing",
+   "time": "2026-12-23T20:40:47+05:30",
+   "headline": "Pursuant to the inter-se transfer of 78,55,68,919 shares amongst the promoters, Network18 Media & Investments Limited has become a direct subsidiary of the Company",
+   "why": [
+    {
+     "text": "No rule matched, so it is shown rather than hidden.",
+     "evidence": "NSE subject \"General Updates\""
+    }
+   ],
+   "filings": [
+    {
+     "id": "106895948",
+     "time": "2026-12-23T20:40:47+05:30",
+     "subject": "General Updates",
+     "headline": "Pursuant to the inter-se transfer of 78,55,68,919 shares amongst the promoters, Network18 Media & Investments Limited has become a direct subsidiary of the Company",
+     "nse_summary": "Pursuant to the inter-se transfer of 78,55,68,919 shares amongst the promoters, Network18 Media & Investments Limited has become a direct subsidiary of the Company.",
+     "url": "https://nsearchives.nseindia.in/corporate/kavinavora_23122026203937_SE_23122026.pdf",
+     "size": "120.28 KB",
+     "category": "unclassified",
+     "tier": "worth_knowing",
+     "reason": "No rule matched, so it is shown rather than hidden.",
+     "evidence": "NSE subject \"General Updates\""
+    }
+   ],
+   "related": [
+    "M&A",
+    "Credit rating"
+   ],
+   "rank": 8,
+   "rank_reason": "8th of 10 in Worth knowing. Cards sort by category (Unclassified is 20th in the order), then newest first."
+  },
+  {
    "id": "INFY:unclassified:106894777",
    "symbol": "INFY",
    "company": "Infosys Limited",
@@ -1135,9 +1189,26 @@
     {
      "text": "No rule matched, so it is shown rather than hidden.",
      "evidence": "NSE subject \"General Updates\""
+    },
+    {
+     "text": "2 filings from INFY about unclassified in this window are grouped into one card.",
+     "evidence": null
     }
    ],
    "filings": [
+    {
+     "id": "106897876",
+     "time": "2026-12-24T20:59:19+05:30",
+     "subject": "General Updates",
+     "headline": "Stepdown majority owned subsidiary Stater Belgium N.V./S.A. has entered into a joint venture agreement with HypoPass CV",
+     "nse_summary": "Infosys Limited has informed the Exchange about stepdown majority owned subsidiary Stater Belgium N.V./S.A. has entered into a joint venture agreement with HypoPass CV.",
+     "url": "https://nsearchives.nseindia.in/corporate/Infosys_24122026205900_SE_Intimation_24122026_Hypopass.pdf",
+     "size": "3.17 MB",
+     "category": "unclassified",
+     "tier": "worth_knowing",
+     "reason": "No rule matched, so it is shown rather than hidden.",
+     "evidence": "NSE subject \"General Updates\""
+    },
     {
      "id": "106894777",
      "time": "2026-12-23T10:09:10+05:30",
@@ -1153,8 +1224,8 @@
     }
    ],
    "related": [],
-   "rank": 8,
-   "rank_reason": "8th of 10 in Worth knowing. Cards sort by category (Unclassified is 20th in the order), then newest first."
+   "rank": 9,
+   "rank_reason": "9th of 10 in Worth knowing. Cards sort by category (Unclassified is 20th in the order), then newest first."
   },
   {
    "id": "IRCTC:unclassified:106891298",
@@ -1190,71 +1261,45 @@
     "Orders & business update",
     "Dividend"
    ],
-   "rank": 9,
-   "rank_reason": "9th of 10 in Worth knowing. Cards sort by category (Unclassified is 20th in the order), then newest first."
-  },
-  {
-   "id": "RELIANCE:unclassified:106889337",
-   "symbol": "RELIANCE",
-   "company": "Reliance Industries Limited",
-   "category": "unclassified",
-   "category_label": "Unclassified",
-   "tier": "worth_knowing",
-   "time": "2026-12-17T08:20:44+05:30",
-   "headline": "Please find attached a media release by the Company, titled Reliance in partnership with ONGC Videsh and Repsol signs agreement with PDVSA for Carabobo 1 Centro Norte project",
-   "why": [
-    {
-     "text": "No rule matched, so it is shown rather than hidden.",
-     "evidence": "NSE subject \"Updates\""
-    },
-    {
-     "text": "2 filings from RELIANCE about unclassified in this window are grouped into one card.",
-     "evidence": null
-    }
-   ],
-   "filings": [
-    {
-     "id": "106895948",
-     "time": "2026-12-23T20:40:47+05:30",
-     "subject": "General Updates",
-     "headline": "Pursuant to the inter-se transfer of 78,55,68,919 shares amongst the promoters, Network18 Media & Investments Limited has become a direct subsidiary of the Company",
-     "nse_summary": "Pursuant to the inter-se transfer of 78,55,68,919 shares amongst the promoters, Network18 Media & Investments Limited has become a direct subsidiary of the Company.",
-     "url": "https://nsearchives.nseindia.in/corporate/kavinavora_23122026203937_SE_23122026.pdf",
-     "size": "120.28 KB",
-     "category": "unclassified",
-     "tier": "worth_knowing",
-     "reason": "No rule matched, so it is shown rather than hidden.",
-     "evidence": "NSE subject \"General Updates\""
-    },
-    {
-     "id": "106889337",
-     "time": "2026-12-17T08:20:44+05:30",
-     "subject": "Updates",
-     "headline": "Please find attached a media release by the Company, titled Reliance in partnership with ONGC Videsh and Repsol signs agreement with PDVSA for Carabobo 1 Centro Norte project",
-     "nse_summary": "Please find attached a media release by the Company, titled Reliance in partnership with ONGC Videsh and Repsol signs agreement with PDVSA for Carabobo 1 Centro Norte project .",
-     "url": "https://nsearchives.nseindia.in/corporate/kavinavora_17122026081958_17122026.pdf",
-     "size": "399.31 KB",
-     "category": "unclassified",
-     "tier": "worth_knowing",
-     "reason": "No rule matched, so it is shown rather than hidden.",
-     "evidence": "NSE subject \"Updates\""
-    }
-   ],
-   "related": [
-    "M&A",
-    "Credit rating"
-   ],
    "rank": 10,
    "rank_reason": "10th of 10 in Worth knowing. Cards sort by category (Unclassified is 20th in the order), then newest first."
   }
  ],
  "routine": {
-  "count": 11,
+  "count": 6,
   "groups": [
    {
     "label": "Routine paperwork",
     "reason": "Routine compliance paperwork.",
     "items": [
+     {
+      "id": "106897273",
+      "time": "2026-12-24T16:14:39+05:30",
+      "subject": "Change in Auditors",
+      "headline": "Change in Auditors of the company",
+      "nse_summary": "State Bank Of India has informed the Exchange regarding Change in Auditors of the company.",
+      "url": "https://nsearchives.nseindia.in/corporate/SBIN_24122026161342_BSE_NSE_SCA_24122026.pdf",
+      "size": "274.75 KB",
+      "category": "routine_paperwork",
+      "tier": "routine",
+      "reason": "Routine compliance paperwork.",
+      "evidence": "NSE subject \"Change in Auditors\"",
+      "symbol": "SBIN"
+     },
+     {
+      "id": "106896747",
+      "time": "2026-12-24T12:43:55+05:30",
+      "subject": "ESOP/ESOS/ESPS",
+      "headline": "Allotment of 242242 Shares",
+      "nse_summary": "HDFC Bank Limited has informed the Exchange regarding Allotment of 242242 Shares.",
+      "url": "https://nsearchives.nseindia.in/corporate/HDFCBANK_24122026124024_SELetterESOP24122026.pdf",
+      "size": "283.60 KB",
+      "category": "routine_paperwork",
+      "tier": "routine",
+      "reason": "Routine compliance paperwork.",
+      "evidence": "NSE subject \"ESOP/ESOS/ESPS\"",
+      "symbol": "HDFCBANK"
+     },
      {
       "id": "106895300",
       "time": "2026-12-23T15:28:39+05:30",
@@ -1310,131 +1355,14 @@
       "reason": "Routine compliance paperwork.",
       "evidence": "NSE subject \"Trading Window\"",
       "symbol": "IRCTC"
-     },
-     {
-      "id": "106889766",
-      "time": "2026-12-17T14:21:28+05:30",
-      "subject": "ESOP/ESOS/ESPS",
-      "headline": "Allotment of 1296876 Shares",
-      "nse_summary": "HDFC Bank Limited has informed the Exchange regarding Allotment of 1296876 Shares.",
-      "url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_17122026142050_SELetterESOP17122026.pdf",
-      "size": "283.96 KB",
-      "category": "routine_paperwork",
-      "tier": "routine",
-      "reason": "Routine compliance paperwork.",
-      "evidence": "NSE subject \"ESOP/ESOS/ESPS\"",
-      "symbol": "HDFCBANK"
-     },
-     {
-      "id": "106889603",
-      "time": "2026-12-17T11:55:16+05:30",
-      "subject": "Allotment of Securities",
-      "headline": "Allotment of 271500 securities pursuant to ESOP/ESPS at its meeting held on December 17, 2026",
-      "nse_summary": "ITC Limited has informed the Exchange regarding allotment of 271500 securities pursuant to ESOP/ESPS at its meeting held on December 17, 2026",
-      "url": "https://nsearchives.nseindia.in/corporate/ITC_17122026115508_SE.pdf",
-      "size": "418.99 KB",
-      "category": "routine_paperwork",
-      "tier": "routine",
-      "reason": "Routine compliance paperwork.",
-      "evidence": "NSE subject \"Allotment of Securities\"",
-      "symbol": "ITC"
      }
     ],
     "count": 6
-   },
-   {
-    "label": "Investor meetings",
-    "reason": "Schedules of analyst and investor meetings.",
-    "items": [
-     {
-      "id": "106890019",
-      "time": "2026-12-17T17:35:51+05:30",
-      "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
-      "headline": "Schedule of meet",
-      "nse_summary": "Hindustan Aeronautics Limited has informed the Exchange about Schedule of meet",
-      "url": "https://nsearchives.nseindia.in/corporate/HAL_17122026173540_InvestorsMeet_17122026.pdf",
-      "size": "222.89 KB",
-      "category": "investor_meetings",
-      "tier": "routine",
-      "reason": "Schedules of analyst and investor meetings.",
-      "evidence": "NSE subject \"Analysts/Institutional Investor Meet/Con. Call Updates\"",
-      "symbol": "HAL"
-     },
-     {
-      "id": "106889968",
-      "time": "2026-12-17T17:06:33+05:30",
-      "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
-      "headline": "Investor interaction arranged by Citi",
-      "nse_summary": "State Bank Of India has informed the Exchange about investor interaction arranged by Citi",
-      "url": "https://nsearchives.nseindia.in/corporate/SBIN_17122026170618_MeetOutcome17122026.pdf",
-      "size": "230.66 KB",
-      "category": "investor_meetings",
-      "tier": "routine",
-      "reason": "Schedules of analyst and investor meetings.",
-      "evidence": "NSE subject \"Analysts/Institutional Investor Meet/Con. Call Updates\"",
-      "symbol": "SBIN"
-     },
-     {
-      "id": "106889828",
-      "time": "2026-12-17T15:47:17+05:30",
-      "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
-      "headline": "Schedule of Investor meet",
-      "nse_summary": "Global Health Limited has informed the Exchange about Schedule of Investor meet.",
-      "url": "https://nsearchives.nseindia.in/corporate/MEDANTA21_17122026154451_GHLANALYSTSMEETDECEMBER172026SIGNED.pdf",
-      "size": "878.65 KB",
-      "category": "investor_meetings",
-      "tier": "routine",
-      "reason": "Schedules of analyst and investor meetings.",
-      "evidence": "NSE subject \"Analysts/Institutional Investor Meet/Con. Call Updates\"",
-      "symbol": "MEDANTA"
-     },
-     {
-      "id": "106889751",
-      "time": "2026-12-17T13:52:33+05:30",
-      "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
-      "headline": "Outcome of Analyst/ Institutional Investor Meet",
-      "nse_summary": "Dixon Technologies (India) Limited has informed the Exchange about Outcome of Analyst/ Institutional Investor Meet",
-      "url": "https://nsearchives.nseindia.in/corporate/DIXON_17122026135216_InvestorMeetOutcome17122026.pdf",
-      "size": "618.96 KB",
-      "category": "investor_meetings",
-      "tier": "routine",
-      "reason": "Schedules of analyst and investor meetings.",
-      "evidence": "NSE subject \"Analysts/Institutional Investor Meet/Con. Call Updates\"",
-      "symbol": "DIXON"
-     }
-    ],
-    "count": 4
-   },
-   {
-    "label": "Shareholder meeting",
-    "reason": "AGM/EGM and postal-ballot notices and results.",
-    "items": [
-     {
-      "id": "106889555",
-      "time": "2026-12-17T11:07:05+05:30",
-      "subject": "Copy of Newspaper Publication",
-      "headline": "Newspaper Publication confirming the dispatch of Postal Ballot Notice",
-      "nse_summary": "Trent Limited has informed the Exchange about Newspaper Publication confirming the dispatch of Postal Ballot Notice",
-      "url": "https://nsearchives.nseindia.in/corporate/TRENT_17122026110609_Reg30NewspaperAdvertisementPostalBallotNoticeDec2026.pdf",
-      "size": "6.89 MB",
-      "category": "agm_egm",
-      "tier": "routine",
-      "reason": "AGM/EGM and postal-ballot notices and results.",
-      "evidence": "NSE subject \"Copy of Newspaper Publication\"",
-      "symbol": "TRENT"
-     }
-    ],
-    "count": 1
    }
   ]
  },
  "price_check": {
   "sessions": [
-   {
-    "day": "2026-12-17",
-    "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261217_F_0000.csv.zip",
-    "stocks": 18
-   },
    {
     "day": "2026-12-18",
     "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261218_F_0000.csv.zip",
@@ -1453,6 +1381,11 @@
    {
     "day": "2026-12-23",
     "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261223_F_0000.csv.zip",
+    "stocks": 18
+   },
+   {
+    "day": "2026-12-24",
+    "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261224_F_0000.csv.zip",
     "stocks": 18
    }
   ],
