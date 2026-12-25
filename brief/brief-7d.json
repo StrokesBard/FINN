@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-25T00:32:41.396939+05:30",
+ "generated_at": "2026-12-26T00:24:29.032680+05:30",
  "window": {
   "key": "7d",
   "label": "Last 7 days",
-  "start": "2026-12-18T00:32:41.396939+05:30",
-  "end": "2026-12-25T00:32:41.396939+05:30"
+  "start": "2026-12-19T00:24:29.032680+05:30",
+  "end": "2026-12-26T00:24:29.032680+05:30"
  },
  "windows": [
   {
@@ -104,11 +104,11 @@
   "volume_lookback_sessions": 20
  },
  "counts": {
-  "needs_you": 7,
-  "worth_knowing": 10,
+  "needs_you": 2,
+  "worth_knowing": 8,
   "routine_filings": 6,
-  "filings": 20,
-  "companies": 11
+  "filings": 17,
+  "companies": 10
  },
  "cards": [
   {
@@ -246,594 +246,7 @@
    ],
    "related": [],
    "rank": 1,
-   "rank_reason": "1st of 7 in Needs you. Cards sort by category (Unusual move is 2nd in the order), then newest first."
-  },
-  {
-   "id": "ALKEM:price_move:2026-12-18",
-   "symbol": "ALKEM",
-   "company": "Alkem Laboratories Limited",
-   "category": "price_move",
-   "category_label": "Unusual move",
-   "tier": "needs_you",
-   "time": "2026-12-18T15:30:00+05:30",
-   "headline": "Unusual volume",
-   "why": [
-    {
-     "text": "18 Dec: Traded 2.8× its average volume of the previous 20 sessions, beyond your 2× threshold.",
-     "evidence": "NSE bhavcopy files 19 Nov – 18 Dec 2026"
-    }
-   ],
-   "filings": [],
-   "moves": [
-    {
-     "day": "2026-12-18",
-     "close": 5392.5,
-     "prev_close": 5219.5,
-     "change_pct": 3.3144937254526274,
-     "volume": 350007,
-     "avg_volume": 126917.45,
-     "volume_multiple": 2.757753169481423,
-     "source_url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261218_F_0000.csv.zip",
-     "lookback": [
-      {
-       "day": "2026-11-19",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261119_F_0000.csv.zip",
-       "volume": 243631
-      },
-      {
-       "day": "2026-11-20",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261120_F_0000.csv.zip",
-       "volume": 69594
-      },
-      {
-       "day": "2026-11-23",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261123_F_0000.csv.zip",
-       "volume": 87667
-      },
-      {
-       "day": "2026-11-25",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261125_F_0000.csv.zip",
-       "volume": 184599
-      },
-      {
-       "day": "2026-11-26",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261126_F_0000.csv.zip",
-       "volume": 132932
-      },
-      {
-       "day": "2026-11-27",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261127_F_0000.csv.zip",
-       "volume": 244462
-      },
-      {
-       "day": "2026-11-30",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261130_F_0000.csv.zip",
-       "volume": 310726
-      },
-      {
-       "day": "2026-12-01",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261201_F_0000.csv.zip",
-       "volume": 187507
-      },
-      {
-       "day": "2026-12-02",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261202_F_0000.csv.zip",
-       "volume": 87629
-      },
-      {
-       "day": "2026-12-03",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261203_F_0000.csv.zip",
-       "volume": 91201
-      },
-      {
-       "day": "2026-12-04",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261204_F_0000.csv.zip",
-       "volume": 116735
-      },
-      {
-       "day": "2026-12-07",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261207_F_0000.csv.zip",
-       "volume": 91259
-      },
-      {
-       "day": "2026-12-08",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261208_F_0000.csv.zip",
-       "volume": 107997
-      },
-      {
-       "day": "2026-12-09",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261209_F_0000.csv.zip",
-       "volume": 57447
-      },
-      {
-       "day": "2026-12-10",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261210_F_0000.csv.zip",
-       "volume": 108206
-      },
-      {
-       "day": "2026-12-11",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261211_F_0000.csv.zip",
-       "volume": 74046
-      },
-      {
-       "day": "2026-12-14",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261214_F_0000.csv.zip",
-       "volume": 67617
-      },
-      {
-       "day": "2026-12-15",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261215_F_0000.csv.zip",
-       "volume": 48363
-      },
-      {
-       "day": "2026-12-16",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261216_F_0000.csv.zip",
-       "volume": 143494
-      },
-      {
-       "day": "2026-12-17",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261217_F_0000.csv.zip",
-       "volume": 83237
-      }
-     ],
-     "price_hit": false,
-     "volume_hit": true,
-     "caveats": []
-    }
-   ],
-   "related": [],
-   "rank": 2,
-   "rank_reason": "2nd of 7 in Needs you. Cards sort by category (Unusual move is 2nd in the order), then newest first."
-  },
-  {
-   "id": "SUNPHARMA:price_move:2026-12-18",
-   "symbol": "SUNPHARMA",
-   "company": "Sun Pharmaceutical Industries Limited",
-   "category": "price_move",
-   "category_label": "Unusual move",
-   "tier": "needs_you",
-   "time": "2026-12-18T15:30:00+05:30",
-   "headline": "Unusual volume",
-   "why": [
-    {
-     "text": "18 Dec: Traded 3.5× its average volume of the previous 20 sessions, beyond your 2× threshold.",
-     "evidence": "NSE bhavcopy files 19 Nov – 18 Dec 2026"
-    }
-   ],
-   "filings": [],
-   "moves": [
-    {
-     "day": "2026-12-18",
-     "close": 2170.8,
-     "prev_close": 2075.0,
-     "change_pct": 4.6168674698795265,
-     "volume": 8564430,
-     "avg_volume": 2478073.55,
-     "volume_multiple": 3.4560838599806694,
-     "source_url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261218_F_0000.csv.zip",
-     "lookback": [
-      {
-       "day": "2026-11-19",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261119_F_0000.csv.zip",
-       "volume": 1995293
-      },
-      {
-       "day": "2026-11-20",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261120_F_0000.csv.zip",
-       "volume": 1916054
-      },
-      {
-       "day": "2026-11-23",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261123_F_0000.csv.zip",
-       "volume": 1580308
-      },
-      {
-       "day": "2026-11-25",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261125_F_0000.csv.zip",
-       "volume": 2383981
-      },
-      {
-       "day": "2026-11-26",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261126_F_0000.csv.zip",
-       "volume": 2313221
-      },
-      {
-       "day": "2026-11-27",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261127_F_0000.csv.zip",
-       "volume": 1653921
-      },
-      {
-       "day": "2026-11-30",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261130_F_0000.csv.zip",
-       "volume": 4753520
-      },
-      {
-       "day": "2026-12-01",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261201_F_0000.csv.zip",
-       "volume": 2370004
-      },
-      {
-       "day": "2026-12-02",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261202_F_0000.csv.zip",
-       "volume": 2038656
-      },
-      {
-       "day": "2026-12-03",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261203_F_0000.csv.zip",
-       "volume": 1529150
-      },
-      {
-       "day": "2026-12-04",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261204_F_0000.csv.zip",
-       "volume": 1647145
-      },
-      {
-       "day": "2026-12-07",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261207_F_0000.csv.zip",
-       "volume": 1774682
-      },
-      {
-       "day": "2026-12-08",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261208_F_0000.csv.zip",
-       "volume": 1704819
-      },
-      {
-       "day": "2026-12-09",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261209_F_0000.csv.zip",
-       "volume": 1465737
-      },
-      {
-       "day": "2026-12-10",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261210_F_0000.csv.zip",
-       "volume": 1874928
-      },
-      {
-       "day": "2026-12-11",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261211_F_0000.csv.zip",
-       "volume": 1809492
-      },
-      {
-       "day": "2026-12-14",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261214_F_0000.csv.zip",
-       "volume": 5133683
-      },
-      {
-       "day": "2026-12-15",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261215_F_0000.csv.zip",
-       "volume": 3788839
-      },
-      {
-       "day": "2026-12-16",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261216_F_0000.csv.zip",
-       "volume": 4722485
-      },
-      {
-       "day": "2026-12-17",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261217_F_0000.csv.zip",
-       "volume": 3105553
-      }
-     ],
-     "price_hit": false,
-     "volume_hit": true,
-     "caveats": []
-    }
-   ],
-   "related": [
-    "Credit rating"
-   ],
-   "rank": 3,
-   "rank_reason": "3rd of 7 in Needs you. Cards sort by category (Unusual move is 2nd in the order), then newest first."
-  },
-  {
-   "id": "TRENT:price_move:2026-12-18",
-   "symbol": "TRENT",
-   "company": "Trent Limited",
-   "category": "price_move",
-   "category_label": "Unusual move",
-   "tier": "needs_you",
-   "time": "2026-12-18T15:30:00+05:30",
-   "headline": "Unusual volume",
-   "why": [
-    {
-     "text": "18 Dec: Traded 12.0× its average volume of the previous 20 sessions, beyond your 2× threshold.",
-     "evidence": "NSE bhavcopy files 19 Nov – 18 Dec 2026"
-    }
-   ],
-   "filings": [],
-   "moves": [
-    {
-     "day": "2026-12-18",
-     "close": 3195.9,
-     "prev_close": 3221.0,
-     "change_pct": -0.7792610990375648,
-     "volume": 11116751,
-     "avg_volume": 929709.8,
-     "volume_multiple": 11.957226867996873,
-     "source_url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261218_F_0000.csv.zip",
-     "lookback": [
-      {
-       "day": "2026-11-19",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261119_F_0000.csv.zip",
-       "volume": 757354
-      },
-      {
-       "day": "2026-11-20",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261120_F_0000.csv.zip",
-       "volume": 1252578
-      },
-      {
-       "day": "2026-11-23",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261123_F_0000.csv.zip",
-       "volume": 436980
-      },
-      {
-       "day": "2026-11-25",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261125_F_0000.csv.zip",
-       "volume": 1846939
-      },
-      {
-       "day": "2026-11-26",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261126_F_0000.csv.zip",
-       "volume": 528469
-      },
-      {
-       "day": "2026-11-27",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261127_F_0000.csv.zip",
-       "volume": 579274
-      },
-      {
-       "day": "2026-11-30",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261130_F_0000.csv.zip",
-       "volume": 1290393
-      },
-      {
-       "day": "2026-12-01",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261201_F_0000.csv.zip",
-       "volume": 817162
-      },
-      {
-       "day": "2026-12-02",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261202_F_0000.csv.zip",
-       "volume": 2459615
-      },
-      {
-       "day": "2026-12-03",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261203_F_0000.csv.zip",
-       "volume": 1054703
-      },
-      {
-       "day": "2026-12-04",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261204_F_0000.csv.zip",
-       "volume": 867233
-      },
-      {
-       "day": "2026-12-07",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261207_F_0000.csv.zip",
-       "volume": 574174
-      },
-      {
-       "day": "2026-12-08",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261208_F_0000.csv.zip",
-       "volume": 705184
-      },
-      {
-       "day": "2026-12-09",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261209_F_0000.csv.zip",
-       "volume": 535284
-      },
-      {
-       "day": "2026-12-10",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261210_F_0000.csv.zip",
-       "volume": 778980
-      },
-      {
-       "day": "2026-12-11",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261211_F_0000.csv.zip",
-       "volume": 343588
-      },
-      {
-       "day": "2026-12-14",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261214_F_0000.csv.zip",
-       "volume": 620796
-      },
-      {
-       "day": "2026-12-15",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261215_F_0000.csv.zip",
-       "volume": 793691
-      },
-      {
-       "day": "2026-12-16",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261216_F_0000.csv.zip",
-       "volume": 1303959
-      },
-      {
-       "day": "2026-12-17",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261217_F_0000.csv.zip",
-       "volume": 1047840
-      }
-     ],
-     "price_hit": false,
-     "volume_hit": true,
-     "caveats": []
-    }
-   ],
-   "related": [],
-   "rank": 4,
-   "rank_reason": "4th of 7 in Needs you. Cards sort by category (Unusual move is 2nd in the order), then newest first."
-  },
-  {
-   "id": "MEDANTA:price_move:2026-12-18",
-   "symbol": "MEDANTA",
-   "company": "Global Health Limited",
-   "category": "price_move",
-   "category_label": "Unusual move",
-   "tier": "needs_you",
-   "time": "2026-12-18T15:30:00+05:30",
-   "headline": "Unusual volume",
-   "why": [
-    {
-     "text": "18 Dec: Traded 3.4× its average volume of the previous 20 sessions, beyond your 2× threshold.",
-     "evidence": "NSE bhavcopy files 19 Nov – 18 Dec 2026"
-    }
-   ],
-   "filings": [],
-   "moves": [
-    {
-     "day": "2026-12-18",
-     "close": 1596.2,
-     "prev_close": 1533.5,
-     "change_pct": 4.088686012389964,
-     "volume": 1068368,
-     "avg_volume": 315597.85,
-     "volume_multiple": 3.385219512743829,
-     "source_url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261218_F_0000.csv.zip",
-     "lookback": [
-      {
-       "day": "2026-11-19",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261119_F_0000.csv.zip",
-       "volume": 282387
-      },
-      {
-       "day": "2026-11-20",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261120_F_0000.csv.zip",
-       "volume": 265365
-      },
-      {
-       "day": "2026-11-23",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261123_F_0000.csv.zip",
-       "volume": 358251
-      },
-      {
-       "day": "2026-11-25",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261125_F_0000.csv.zip",
-       "volume": 205087
-      },
-      {
-       "day": "2026-11-26",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261126_F_0000.csv.zip",
-       "volume": 129873
-      },
-      {
-       "day": "2026-11-27",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261127_F_0000.csv.zip",
-       "volume": 187465
-      },
-      {
-       "day": "2026-11-30",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261130_F_0000.csv.zip",
-       "volume": 573915
-      },
-      {
-       "day": "2026-12-01",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261201_F_0000.csv.zip",
-       "volume": 174318
-      },
-      {
-       "day": "2026-12-02",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261202_F_0000.csv.zip",
-       "volume": 323387
-      },
-      {
-       "day": "2026-12-03",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261203_F_0000.csv.zip",
-       "volume": 864805
-      },
-      {
-       "day": "2026-12-04",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261204_F_0000.csv.zip",
-       "volume": 715034
-      },
-      {
-       "day": "2026-12-07",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261207_F_0000.csv.zip",
-       "volume": 229582
-      },
-      {
-       "day": "2026-12-08",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261208_F_0000.csv.zip",
-       "volume": 139331
-      },
-      {
-       "day": "2026-12-09",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261209_F_0000.csv.zip",
-       "volume": 202672
-      },
-      {
-       "day": "2026-12-10",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261210_F_0000.csv.zip",
-       "volume": 115163
-      },
-      {
-       "day": "2026-12-11",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261211_F_0000.csv.zip",
-       "volume": 128008
-      },
-      {
-       "day": "2026-12-14",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261214_F_0000.csv.zip",
-       "volume": 441595
-      },
-      {
-       "day": "2026-12-15",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261215_F_0000.csv.zip",
-       "volume": 509687
-      },
-      {
-       "day": "2026-12-16",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261216_F_0000.csv.zip",
-       "volume": 290364
-      },
-      {
-       "day": "2026-12-17",
-       "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261217_F_0000.csv.zip",
-       "volume": 175668
-      }
-     ],
-     "price_hit": false,
-     "volume_hit": true,
-     "caveats": []
-    }
-   ],
-   "related": [],
-   "rank": 5,
-   "rank_reason": "5th of 7 in Needs you. Cards sort by category (Unusual move is 2nd in the order), then newest first."
-  },
-  {
-   "id": "RELIANCE:mna:106891535",
-   "symbol": "RELIANCE",
-   "company": "Reliance Industries Limited",
-   "category": "mna",
-   "category_label": "M&A",
-   "tier": "needs_you",
-   "time": "2026-12-18T23:15:05+05:30",
-   "headline": "This is to inform that Radisys Systems Equipment Trading (Shanghai) Co., Ltd. ( Radisys Shanghai ), a step-down subsidiary of the Company, had filed for voluntary dissolution and as per certificate received from China (Shanghai) Pilot Free Trade Zone Administration for Market Regulation, Radisys Shanghai stands dissolved effective December 16, 2026",
-   "why": [
-    {
-     "text": "Acquisitions, mergers, demergers and disposals are material.",
-     "evidence": "NSE subject \"Other Restructuring\""
-    }
-   ],
-   "filings": [
-    {
-     "id": "106891535",
-     "time": "2026-12-18T23:15:05+05:30",
-     "subject": "Other Restructuring",
-     "headline": "This is to inform that Radisys Systems Equipment Trading (Shanghai) Co., Ltd. ( Radisys Shanghai ), a step-down subsidiary of the Company, had filed for voluntary dissolution and as per certificate received from China (Shanghai) Pilot Free Trade Zone Administration for Market Regulation, Radisys Shanghai stands dissolved effective December 16, 2026",
-     "nse_summary": "This is to inform that Radisys Systems Equipment Trading (Shanghai) Co., Ltd. ( Radisys Shanghai ), a step-down subsidiary of the Company, had filed for voluntary dissolution and as per certificate received from China (Shanghai) Pilot Free Trade Zone Administration for Market Regulation, Radisys Shanghai stands dissolved effective December 16, 2026.",
-     "url": "https://nsearchives.nseindia.in/corporate/kavinavora_18122026231440_SE18122026.pdf",
-     "size": "172.86 KB",
-     "category": "mna",
-     "tier": "needs_you",
-     "reason": "Acquisitions, mergers, demergers and disposals are material.",
-     "evidence": "NSE subject \"Other Restructuring\""
-    }
-   ],
-   "related": [
-    "Credit rating",
-    "Unclassified"
-   ],
-   "rank": 6,
-   "rank_reason": "6th of 7 in Needs you. Cards sort by category (M&A is 4th in the order), then newest first."
+   "rank_reason": "1st of 2 in Needs you. Cards sort by category (Unusual move is 2nd in the order), then newest first."
   },
   {
    "id": "KEC:litigation:106892886",
@@ -866,8 +279,8 @@
     }
    ],
    "related": [],
-   "rank": 7,
-   "rank_reason": "7th of 7 in Needs you. Cards sort by category (Litigation / regulatory is 5th in the order), then newest first."
+   "rank": 2,
+   "rank_reason": "2nd of 2 in Needs you. Cards sort by category (Litigation / regulatory is 5th in the order), then newest first."
   },
   {
    "id": "RELIANCE:credit_rating:106894453",
@@ -900,11 +313,10 @@
     }
    ],
    "related": [
-    "M&A",
     "Unclassified"
    ],
    "rank": 1,
-   "rank_reason": "1st of 10 in Worth knowing. Cards sort by category (Credit rating is 9th in the order), then newest first."
+   "rank_reason": "1st of 8 in Worth knowing. Cards sort by category (Credit rating is 9th in the order), then newest first."
   },
   {
    "id": "SBIN:credit_rating:106891816",
@@ -940,43 +352,7 @@
     "Orders & business update"
    ],
    "rank": 2,
-   "rank_reason": "2nd of 10 in Worth knowing. Cards sort by category (Credit rating is 9th in the order), then newest first."
-  },
-  {
-   "id": "SUNPHARMA:credit_rating:106891418",
-   "symbol": "SUNPHARMA",
-   "company": "Sun Pharmaceutical Industries Limited",
-   "category": "credit_rating",
-   "category_label": "Credit rating",
-   "tier": "worth_knowing",
-   "time": "2026-12-18T19:51:08+05:30",
-   "headline": "Credit Rating",
-   "why": [
-    {
-     "text": "A rating action without a downgrade.",
-     "evidence": "NSE subject \"Credit Rating\""
-    }
-   ],
-   "filings": [
-    {
-     "id": "106891418",
-     "time": "2026-12-18T19:51:08+05:30",
-     "subject": "Credit Rating",
-     "headline": "Credit Rating",
-     "nse_summary": "Sun Pharmaceutical Industries Limited has informed the Exchange about Credit Rating",
-     "url": "https://nsearchives.nseindia.in/corporate/SUNSEC_18122026194647_Intimation_to_SE_SPIL_Organon_Moody_Credit_Rating.pdf",
-     "size": "293.69 KB",
-     "category": "credit_rating",
-     "tier": "worth_knowing",
-     "reason": "A rating action without a downgrade.",
-     "evidence": "NSE subject \"Credit Rating\""
-    }
-   ],
-   "related": [
-    "Unusual move"
-   ],
-   "rank": 3,
-   "rank_reason": "3rd of 10 in Worth knowing. Cards sort by category (Credit rating is 9th in the order), then newest first."
+   "rank_reason": "2nd of 8 in Worth knowing. Cards sort by category (Credit rating is 9th in the order), then newest first."
   },
   {
    "id": "SBIN:orders_business:106897394",
@@ -1011,8 +387,8 @@
    "related": [
     "Credit rating"
    ],
-   "rank": 4,
-   "rank_reason": "4th of 10 in Worth knowing. Cards sort by category (Orders & business update is 12th in the order), then newest first."
+   "rank": 3,
+   "rank_reason": "3rd of 8 in Worth knowing. Cards sort by category (Orders & business update is 12th in the order), then newest first."
   },
   {
    "id": "CDSL:orders_business:106895146",
@@ -1062,8 +438,8 @@
     }
    ],
    "related": [],
-   "rank": 5,
-   "rank_reason": "5th of 10 in Worth knowing. Cards sort by category (Orders & business update is 12th in the order), then newest first."
+   "rank": 4,
+   "rank_reason": "4th of 8 in Worth knowing. Cards sort by category (Orders & business update is 12th in the order), then newest first."
   },
   {
    "id": "IRCTC:orders_business:106891810",
@@ -1096,11 +472,10 @@
     }
    ],
    "related": [
-    "Unclassified",
     "Dividend"
    ],
-   "rank": 6,
-   "rank_reason": "6th of 10 in Worth knowing. Cards sort by category (Orders & business update is 12th in the order), then newest first."
+   "rank": 5,
+   "rank_reason": "5th of 8 in Worth knowing. Cards sort by category (Orders & business update is 12th in the order), then newest first."
   },
   {
    "id": "IRCTC:dividend:106892958",
@@ -1133,11 +508,10 @@
     }
    ],
    "related": [
-    "Unclassified",
     "Orders & business update"
    ],
-   "rank": 7,
-   "rank_reason": "7th of 10 in Worth knowing. Cards sort by category (Dividend is 16th in the order), then newest first."
+   "rank": 6,
+   "rank_reason": "6th of 8 in Worth knowing. Cards sort by category (Dividend is 16th in the order), then newest first."
   },
   {
    "id": "RELIANCE:unclassified:106895948",
@@ -1170,11 +544,10 @@
     }
    ],
    "related": [
-    "M&A",
     "Credit rating"
    ],
-   "rank": 8,
-   "rank_reason": "8th of 10 in Worth knowing. Cards sort by category (Unclassified is 20th in the order), then newest first."
+   "rank": 7,
+   "rank_reason": "7th of 8 in Worth knowing. Cards sort by category (Unclassified is 20th in the order), then newest first."
   },
   {
    "id": "INFY:unclassified:106894777",
@@ -1224,45 +597,8 @@
     }
    ],
    "related": [],
-   "rank": 9,
-   "rank_reason": "9th of 10 in Worth knowing. Cards sort by category (Unclassified is 20th in the order), then newest first."
-  },
-  {
-   "id": "IRCTC:unclassified:106891298",
-   "symbol": "IRCTC",
-   "company": "Indian Railway Catering And Tourism Corporation Limited",
-   "category": "unclassified",
-   "category_label": "Unclassified",
-   "tier": "worth_knowing",
-   "time": "2026-12-18T18:28:47+05:30",
-   "headline": "Review of default opt-in facility in Vande Bharat trains selected to be managed under trial",
-   "why": [
-    {
-     "text": "No rule matched, so it is shown rather than hidden.",
-     "evidence": "NSE subject \"General Updates\""
-    }
-   ],
-   "filings": [
-    {
-     "id": "106891298",
-     "time": "2026-12-18T18:28:47+05:30",
-     "subject": "General Updates",
-     "headline": "Review of default opt-in facility in Vande Bharat trains selected to be managed under trial",
-     "nse_summary": "Indian Railway Catering And Tourism Corporation Limited has informed the Exchange about review of default opt-in facility in Vande Bharat trains selected to be managed under trial.",
-     "url": "https://nsearchives.nseindia.in/corporate/IRCTC_18122026182838_STXintimation18122026.pdf",
-     "size": "235.70 KB",
-     "category": "unclassified",
-     "tier": "worth_knowing",
-     "reason": "No rule matched, so it is shown rather than hidden.",
-     "evidence": "NSE subject \"General Updates\""
-    }
-   ],
-   "related": [
-    "Orders & business update",
-    "Dividend"
-   ],
-   "rank": 10,
-   "rank_reason": "10th of 10 in Worth knowing. Cards sort by category (Unclassified is 20th in the order), then newest first."
+   "rank": 8,
+   "rank_reason": "8th of 8 in Worth knowing. Cards sort by category (Unclassified is 20th in the order), then newest first."
   }
  ],
  "routine": {
@@ -1364,11 +700,6 @@
  "price_check": {
   "sessions": [
    {
-    "day": "2026-12-18",
-    "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261218_F_0000.csv.zip",
-    "stocks": 18
-   },
-   {
     "day": "2026-12-21",
     "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261221_F_0000.csv.zip",
     "stocks": 18
@@ -1390,7 +721,7 @@
    }
   ],
   "stocks": 18,
-  "hits": 5
+  "hits": 1
  },
  "ranking": {
   "tiers": [
@@ -1452,7 +783,7 @@
    }
   ],
   "cards_with_extracts": 0,
-  "filings_waiting": 4,
+  "filings_waiting": 3,
   "claims_shown": 0,
   "claims_discarded": 0,
   "spend": {

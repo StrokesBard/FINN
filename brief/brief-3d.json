@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-25T00:32:41.396939+05:30",
+ "generated_at": "2026-12-26T00:24:29.032680+05:30",
  "window": {
   "key": "3d",
   "label": "Last 3 days",
-  "start": "2026-12-22T00:32:41.396939+05:30",
-  "end": "2026-12-25T00:32:41.396939+05:30"
+  "start": "2026-12-23T00:24:29.032680+05:30",
+  "end": "2026-12-26T00:24:29.032680+05:30"
  },
  "windows": [
   {
@@ -105,48 +105,12 @@
  },
  "counts": {
   "needs_you": 0,
-  "worth_knowing": 5,
-  "routine_filings": 5,
-  "filings": 12,
-  "companies": 8
+  "worth_knowing": 4,
+  "routine_filings": 3,
+  "filings": 9,
+  "companies": 6
  },
  "cards": [
-  {
-   "id": "RELIANCE:credit_rating:106894453",
-   "symbol": "RELIANCE",
-   "company": "Reliance Industries Limited",
-   "category": "credit_rating",
-   "category_label": "Credit rating",
-   "tier": "worth_knowing",
-   "time": "2026-12-22T21:35:01+05:30",
-   "headline": "Credit Rating",
-   "why": [
-    {
-     "text": "A rating action without a downgrade.",
-     "evidence": "NSE subject \"Credit Rating\""
-    }
-   ],
-   "filings": [
-    {
-     "id": "106894453",
-     "time": "2026-12-22T21:35:01+05:30",
-     "subject": "Credit Rating",
-     "headline": "Credit Rating",
-     "nse_summary": "Reliance Industries Limited has informed the Exchange about Credit Rating",
-     "url": "https://nsearchives.nseindia.in/corporate/Bparekh_22122026213401_RIL_SELetter_22122026.pdf",
-     "size": "279.11 KB",
-     "category": "credit_rating",
-     "tier": "worth_knowing",
-     "reason": "A rating action without a downgrade.",
-     "evidence": "NSE subject \"Credit Rating\""
-    }
-   ],
-   "related": [
-    "Unclassified"
-   ],
-   "rank": 1,
-   "rank_reason": "1st of 5 in Worth knowing. Cards sort by category (Credit rating is 9th in the order), then newest first."
-  },
   {
    "id": "SBIN:orders_business:106897394",
    "symbol": "SBIN",
@@ -178,8 +142,8 @@
     }
    ],
    "related": [],
-   "rank": 2,
-   "rank_reason": "2nd of 5 in Worth knowing. Cards sort by category (Orders & business update is 12th in the order), then newest first."
+   "rank": 1,
+   "rank_reason": "1st of 4 in Worth knowing. Cards sort by category (Orders & business update is 12th in the order), then newest first."
   },
   {
    "id": "CDSL:orders_business:106895146",
@@ -229,8 +193,8 @@
     }
    ],
    "related": [],
-   "rank": 3,
-   "rank_reason": "3rd of 5 in Worth knowing. Cards sort by category (Orders & business update is 12th in the order), then newest first."
+   "rank": 2,
+   "rank_reason": "2nd of 4 in Worth knowing. Cards sort by category (Orders & business update is 12th in the order), then newest first."
   },
   {
    "id": "RELIANCE:unclassified:106895948",
@@ -262,11 +226,9 @@
      "evidence": "NSE subject \"General Updates\""
     }
    ],
-   "related": [
-    "Credit rating"
-   ],
-   "rank": 4,
-   "rank_reason": "4th of 5 in Worth knowing. Cards sort by category (Unclassified is 20th in the order), then newest first."
+   "related": [],
+   "rank": 3,
+   "rank_reason": "3rd of 4 in Worth knowing. Cards sort by category (Unclassified is 20th in the order), then newest first."
   },
   {
    "id": "INFY:unclassified:106894777",
@@ -316,12 +278,12 @@
     }
    ],
    "related": [],
-   "rank": 5,
-   "rank_reason": "5th of 5 in Worth knowing. Cards sort by category (Unclassified is 20th in the order), then newest first."
+   "rank": 4,
+   "rank_reason": "4th of 4 in Worth knowing. Cards sort by category (Unclassified is 20th in the order), then newest first."
   }
  ],
  "routine": {
-  "count": 5,
+  "count": 3,
   "groups": [
    {
     "label": "Routine paperwork",
@@ -368,47 +330,14 @@
       "reason": "Routine compliance paperwork.",
       "evidence": "NSE subject \"Trading Window\"",
       "symbol": "ALKEM"
-     },
-     {
-      "id": "106893639",
-      "time": "2026-12-22T12:32:35+05:30",
-      "subject": "Trading Window",
-      "headline": "The Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
-      "nse_summary": "Global Health Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
-      "url": "https://nsearchives.nseindia.in/corporate/MEDANTA21_22122026123136_GHLTRADINGWINDOWCLOSUREDECEMBER2026SIGNED.pdf",
-      "size": "440.33 KB",
-      "category": "routine_paperwork",
-      "tier": "routine",
-      "reason": "Routine compliance paperwork.",
-      "evidence": "NSE subject \"Trading Window\"",
-      "symbol": "MEDANTA"
-     },
-     {
-      "id": "106893408",
-      "time": "2026-12-22T10:36:04+05:30",
-      "subject": "Trading Window",
-      "headline": "The Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
-      "nse_summary": "National Aluminium Company Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
-      "url": "https://nsearchives.nseindia.in/corporate/bharatsahu_22122026103523_Trading_window.pdf",
-      "size": "278.32 KB",
-      "category": "routine_paperwork",
-      "tier": "routine",
-      "reason": "Routine compliance paperwork.",
-      "evidence": "NSE subject \"Trading Window\"",
-      "symbol": "NATIONALUM"
      }
     ],
-    "count": 5
+    "count": 3
    }
   ]
  },
  "price_check": {
   "sessions": [
-   {
-    "day": "2026-12-22",
-    "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261222_F_0000.csv.zip",
-    "stocks": 18
-   },
    {
     "day": "2026-12-23",
     "url": "https://nsearchives.nseindia.com/content/cm/BhavCopy_NSE_CM_0_0_0_20261223_F_0000.csv.zip",
@@ -483,7 +412,7 @@
    }
   ],
   "cards_with_extracts": 0,
-  "filings_waiting": 2,
+  "filings_waiting": 1,
   "claims_shown": 0,
   "claims_discarded": 0,
   "spend": {
